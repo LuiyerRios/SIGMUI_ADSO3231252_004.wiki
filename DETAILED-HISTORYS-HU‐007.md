@@ -2,8 +2,8 @@ DETAILED HISTORIES | DESCRIPTION
 |------|------------|
 Name | Digital fine generation
 Description | As a traffic officer, I want to issue a digital ticket when a vehicle is expired, in order to enforce municipal regulations
-Acceptance Criteria – Success Stories | The license plate field is mandatory.- Mandatory selection of the parking zone.- Display the amount to be paid per hour or per day.- Allow users to choose how many hours or days they want to park.- Calculate the amount automatically.- Confirm payment automatically.- Generate a payment receipt after completing the above steps.
-Acceptance Criteria – Error Cases |  If the license plate field is empty, display a message stating that the license plate is mandatory.- If no zone is selected, display “You must select a parking zone.”- If the payment fails, display: “Payment error, please try again.”- Do not allow the user to continue if there are empty mandatory fields.
+Acceptance Criteria – Success Stories | Only allow fines if status is “Overdue.” - Generate unique violation number - Record date, time, and location - Send notification to user if registered - Save fine in system history
+Acceptance Criteria – Error Cases |  Attempt to issue a ticket when the status is not “Expired” The vehicle status is Active The status is Unregistered The status is invalid or unrecognized The status changed while the officer was generating the ticket - Error generating unique violation number Failure in numbering service Number collision (duplicate) Database error. Concurrency issues (two fines at the same time) - Error saving fine to history Database failure Write error History service unavailable Timeout when persisting information
 
 Mockups | 
 
