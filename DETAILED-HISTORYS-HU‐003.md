@@ -6,4 +6,15 @@
 |Mockups|Interactive mapa interactivo|
 
 
+Review
 
+
+|Criterion|Comment|
+|----|------------|
+|Complete|Define map display, occupancy levels, rate queries, real-time updates, and multiple error cases (GPS, API, coverage, real-time service).|
+|Consistent|It is consistent with HU-004 (Start parking time), as the user needs to view zones before starting parking.|
+|Negotiable|The map technology (Google Maps, OpenStreetMap), update frequency, and how occupancy is displayed can be discussed without affecting the objective.|
+|Valuable|It allows users to make informed decisions about where to park, improving the experience and optimizing occupancy in areas.|
+|Esteemed|The scope is well defined: integration with map APIs, occupancy service, and rate visualization. This facilitates technical estimation.|
+|Small|It can be developed in a sprint. If it grows in complexity, the real-time update could be split off as a later enhancement.|
+|Verifiable|It can be validated by checking map loading, correct display of areas, occupancy updates, and response to defined failures.|
