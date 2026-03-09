@@ -5,7 +5,7 @@ Description | As a traffic officer, I want to check a vehicle's license plate to
 Acceptance Criteria – Success Stories | Allow entry or scan license plate - Display status: Active / Expired / Not registered - Display start and expiration times - Record query in the system
 Acceptance Criteria – Error Cases |  Error when entering the license plate manually. The license plate contains invalid characters.  Empty field. Blank spaces at the beginning or end. Use of special characters not allowed - Connection error when checking status. Internet connection lost. Server timeout. Query service unavailable. Backend error 500- Error displaying start and end times Dates are not in a valid format Incorrect time zone End date is earlier than start date Date fields are empty
 
-|Mockups|
+Mockups | 
 
 
 Review
