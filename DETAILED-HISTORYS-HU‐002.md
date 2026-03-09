@@ -14,3 +14,5 @@ Revisión
 |Negotiable|It allows you to discuss technical details such as license plate validation methods, email delivery services, password encryption, or complexity rules, without changing the main objective.|
 |Valuable|It is essential for the business, as it allows users to access the system and use the blue zone service. Without registration, there is no revenue generation.|
 |Esteemed|The requirements are clearly defined (form, validations, persistence, and confirmation), which allows for estimating effort in frontend, backend, and database.|
+|Small|It is specific enough to be developed in a sprint. If deemed necessary, sending mail could be split off as a separate technical task.|
+|Verifiable|It can be objectively validated through testing: format validation, duplicate email blocking, minimum password length, successful registration, and defined error handling.|
