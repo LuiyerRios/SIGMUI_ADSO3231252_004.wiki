@@ -8,3 +8,9 @@
 Revisión
 
 |Criterio|Comentario|
+|----|------------|
+|Complete|The story covers scenarios of success and failure, including email validation, password, license plate, duplicate mail, mail delivery failures, and database errors. It clearly defines mandatory entries and business rules.|
+|Consistent|There is no contradiction with the other stories. It is consistent with HU-002 (login) and with the parking stories that require an authenticated user and registered license plate.|
+|Negotiable|It allows you to discuss technical details such as license plate validation methods, email delivery services, password encryption, or complexity rules, without changing the main objective.|
+|Valuable|It is essential for the business, as it allows users to access the system and use the blue zone service. Without registration, there is no revenue generation.|
+|Esteemed|The requirements are clearly defined (form, validations, persistence, and confirmation), which allows for estimating effort in frontend, backend, and database.|
