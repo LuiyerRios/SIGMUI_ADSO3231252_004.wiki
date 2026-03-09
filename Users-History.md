@@ -7,4 +7,4 @@
 |HU005|Parking time extension|Juan Villota|
 |HU006|Verification by transit agent|Juan Villota|
 |HU007|Digital fine generation|Juan Villota|
-|HU008|Municipal administrative dashboard|Juan Villota|
+|HU008|Municipal administrative dashboard|Maicol Ocampo|
