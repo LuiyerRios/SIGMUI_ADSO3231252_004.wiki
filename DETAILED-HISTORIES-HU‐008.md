@@ -1,5 +1,5 @@
 |Name|Municipal administrative dashboard|
-|----|------------|
+--|--
 |Description|As a municipal administrator, I want to see occupancy and revenue statistics by area to evaluate the system's performance.|
 |Acceptance criteria|Display daily, weekly, and monthly revenue. - Display average occupancy by zone. - Allow filtering by date.- Export report in PDF or Excel format.|
 |Error Cases|Error displaying daily, weekly, or monthly income. No data exists for the selected period Error in calculating average occupancy by zone. Incomplete data on arrivals/departures. Incorrect calculation formula.Performance issues Query too heavy Slow or frozen system Error due to high memory consumption.|
