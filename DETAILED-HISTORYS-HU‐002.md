@@ -9,10 +9,10 @@ Revisión
 
 |Criterio|Comentario|
 |----|------------|
-|Complete|The story covers scenarios of success and failure, including email validation, password, license plate, duplicate mail, mail delivery failures, and database errors. It clearly defines mandatory entries and business rules.|
-|Consistent|There is no contradiction with the other stories. It is consistent with HU-002 (login) and with the parking stories that require an authenticated user and registered license plate.|
-|Negotiable|It allows you to discuss technical details such as license plate validation methods, email delivery services, password encryption, or complexity rules, without changing the main objective.|
-|Valuable|It is essential for the business, as it allows users to access the system and use the blue zone service. Without registration, there is no revenue generation.|
-|Esteemed|The requirements are clearly defined (form, validations, persistence, and confirmation), which allows for estimating effort in frontend, backend, and database.|
-|Small|It is specific enough to be developed in a sprint. If deemed necessary, sending mail could be split off as a separate technical task.|
-|Verifiable|It can be objectively validated through testing: format validation, duplicate email blocking, minimum password length, successful registration, and defined error handling.|
+|Complete|Includes credential validation, password recovery, lockout after failed attempts, session management, and system errors. Covers both success and failure scenarios.|
+|Consistent|It is consistent with HU-001, as it depends on previously registered users. It does not contradict any system rules.|
+|Negotiable|Allows you to technically define the authentication mechanism (JWT, sessions, OAuth), lockout time, and session duration without affecting the main purpose.|
+|Valuable|Allows users to access their active parking spaces, which is essential for using the service. Ensures security and access control.|
+|Esteemed|The criteria are clearly defined, facilitating implementation estimates for authentication, session control, and password recovery.|
+|Small|It is a specific and manageable feature within a sprint.|
+|Verifiable|You can test with correct and incorrect credentials, lockout after 5 attempts, session expiration, and password recovery.|
