@@ -18,10 +18,9 @@
 
 ***
 
+## HU-001 - User sign up
 |Name|User sign up|
 --|--
-## HU-001 - User sign up
-
 |Users History| HU-001
 |Description|As a driver, I want to register in the system with my basic information and license plate number so that I can use the blue zone service.
 |Acceptance criteria|-The user must enter their name, email address, andpassword.-The email address cannot be empty and must be in a valid format.-The password must be at least 8 characters long.-The user must register at least one valid license plate.-The system must validate the license plate format.-Duplicate email addresses are not allowed.-The system must send a registration confirmation.|
