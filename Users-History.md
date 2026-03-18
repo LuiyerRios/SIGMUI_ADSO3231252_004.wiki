@@ -43,10 +43,9 @@ Autor | Maicol Ocampo Ortiz
 
 ***
 
+## HU-002 - User sign in
 |Name|User sign in|
 --|--
-## HU-002 - User sign in
-
 |Users History| HU-002
 |Description|As a driver, I want to log in with my email and password to access my active parking spots.|
 |Acceptance criteria|The system must validate credentials,If they are incorrect, display an error message,Allow password recovery,Keep sessions active during continuous use.
@@ -67,10 +66,9 @@ Revisión
 Autor | Maicol Ocampo Ortiz
 
 ***
-
+## HU-003 - Display of available areas
 |Name|Display of available areas|
 --|--
-## HU-003 - Display of available areas
 |Users History| HU-003
 |Description|As a driver, I want to see the available blue zones on a map so I can decide where to park.|
 |Acceptance criteria|Display map with defined areas, Indicate estimated occupancy (High, Medium, Low), Allow selection of area to view rates, Update availability in real time.|
@@ -93,10 +91,9 @@ Review
 Autor | Maicol Ocampo Ortiz
 
 ***
-
+## HU-004 - Start parking time
 Name|Start parking time
 -- | --
-## HU-004 - Start parking time
 |Users History| HU-004
 Description | As a driver, I want to start the parking time, enter my license plate number, and select the zone to park legally and safely on the street.
 Acceptance Criteria – Success Stories | The license plate field is mandatory.- Mandatory selection of the parking zone.- Display the amount to be paid per hour or per day.- Allow users to choose how many hours or days they want to park.- Calculate the amount automatically.- Confirm payment automatically.- Generate a payment receipt after completing the above steps.
@@ -118,11 +115,10 @@ Review
 |Autor|Juan Esteban Villota Zapata|
 
 ***
-
+## HU-005 - Parking time extension
 DETAILED HISTORIES | DESCRIPTION
 |------|------------|
 Name | Parking Time Extension
-## HU-005 - Parking time extension
 |Users History| HU-005
 Description | As a driver, I want to extend the parking time before it expires in order to avoid fines.
 Acceptance Criteria – Success Stories | The system must display the “Extend Time” button if the parking session is active. – Allow users to add additional time. – Recalculate the additional value automatically. – Confirm payment before applying the extension. – Update the new expiration time correctly.
@@ -144,10 +140,10 @@ Autor | Juan Esteban Villota Zapata
 
 ***
 
+## HU-006 - Verification by transit agent
 DETAILED HISTORIES | DESCRIPTION
 -- | --
 Name | Verification by transit agent
-## HU-006 - Verification by transit agent
 |Users History| HU-006
 Description | As a traffic officer, I want to check a vehicle's license plate to verify if it has an active payment
 Acceptance Criteria – Success Stories | Allow entry or scan license plate - Display status: Active / Expired / Not registered - Display start and expiration times - Record query in the system
@@ -169,11 +165,10 @@ Review
 
 
 ***
-
+## HU-007 - Digital fine generation
 DETAILED HISTORIES | DESCRIPTION
 |------|------------|
 Name | Digital fine generation
-## HU-007 - Digital fine generation
 |Users History| HU-007
 Description | As a traffic officer, I want to issue a digital ticket when a vehicle is expired, in order to enforce municipal regulations
 Acceptance Criteria – Success Stories | Only allow fines if status is “Overdue.” - Generate unique violation number - Record date, time, and location - Send notification to user if registered - Save fine in system history
@@ -195,10 +190,9 @@ Autor | Juan Esteban Villota Zapata
 
 
 ***
-
+## HU-008 - Municipal administrative dashboard
 |Name|Municipal administrative dashboard|
 --|--
-## HU-008 - Municipal administrative dashboard
 |Users History| HU-008
 |Description|As a municipal administrator, I want to see occupancy and revenue statistics by area to evaluate the system's performance.|
 |Acceptance criteria|Display daily, weekly, and monthly revenue. - Display average occupancy by zone. - Allow filtering by date.- Export report in PDF or Excel format.|
