@@ -1,13 +1,31 @@
-|HISTORY|DESCRIPTION|RESPONSIBLE|
-|-----|-----|-----|
-|[HU001]|User sign up|Maicol Ocampo|
-|[HU002]|User sign in|Maicol Ocampo|
-|[HU003]|Display of available areas|Maicol Ocampo|
-|[HU004]|Start parking time|Juan Villota|
-|[HU005]|Parking time extension|Juan Villota|
-|[HU006]|Verification by transit agent|Juan Villota|
-|[HU007]|Digital fine generation|Juan Villota|
-|[HU008]|Municipal administrative dashboard|Maicol Ocampo|
+# Users History
+
+## Index
+- [HU-001 - User sign up](#hu-001---user-sign-up)
+- [HU-002 - User sign in](#hu-002---user-sign-in)
+- [HU-003 - Display of available areas](#hu-003---display-of-available-areas)
+- [HU-004 - Start parking time](#hu-004---start-parking-time)
+- [HU-005 - Parking time extension](#hu-005---parking-time-extension)
+- [HU-006 - Verification by transit agent](#hu-006---verification-by-transit-agent)
+- [HU-007 - Digital fine generation](#hu-007---digital-fine-generation)
+- [HU-008 - Municipal administrative dashboard](#hu-008---municipal-administrative-dashboard)
+
+---
+
+## Summary
+
+| HISTORY | DESCRIPTION | RESPONSIBLE |
+|--------|------------|-------------|
+| [HU-001](#hu-001---user-sign-up) | User sign up | Maicol Ocampo |
+| [HU-002](#hu-002---user-sign-in) | User sign in | Maicol Ocampo |
+| [HU-003](#hu-003---display-of-available-areas) | Display of available areas | Maicol Ocampo |
+| [HU-004](#hu-004---start-parking-time) | Start parking time | Juan Villota |
+| [HU-005](#hu-005---parking-time-extension) | Parking time extension | Juan Villota |
+| [HU-006](#hu-006---verification-by-transit-agent) | Verification by transit agent | Juan Villota |
+| [HU-007](#hu-007---digital-fine-generation) | Digital fine generation | Juan Villota |
+| [HU-008](#hu-008---municipal-administrative-dashboard) | Municipal administrative dashboard | Maicol Ocampo |
+
+---
 
 
 ***
