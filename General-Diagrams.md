@@ -14,4 +14,4 @@
 ![Architecture](images/Diagram-General-System-Architecture.png)
 
 ## Diagram-class diagram
-![Diagram]("C:\Users\Aprendiz\Downloads\class diagram.pdf")
+![Diagram]("C:\Users\Aprendiz\Downloads\class diagram.jpg")
