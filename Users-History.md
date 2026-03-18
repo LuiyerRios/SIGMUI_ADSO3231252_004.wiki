@@ -1,16 +1,4 @@
-# Users History
 
-## Index
-- [HU-001 - User sign up](#hu-001---user-sign-up)
-- [HU-002 - User sign in](#hu-002---user-sign-in)
-- [HU-003 - Display of available areas](#hu-003---display-of-available-areas)
-- [HU-004 - Start parking time](#hu-004---start-parking-time)
-- [HU-005 - Parking time extension](#hu-005---parking-time-extension)
-- [HU-006 - Verification by transit agent](#hu-006---verification-by-transit-agent)
-- [HU-007 - Digital fine generation](#hu-007---digital-fine-generation)
-- [HU-008 - Municipal administrative dashboard](#hu-008---municipal-administrative-dashboard)
-
----
 
 ## Summary
 
