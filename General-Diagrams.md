@@ -15,3 +15,7 @@
 
 ## Diagram-class diagram
 ![Diagram](images\class diagram.jpg)
+
+##Class-Diagram
+![Class Diagram](images/Class-Diagram.jpeg)
+
