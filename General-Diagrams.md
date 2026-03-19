@@ -15,6 +15,6 @@
 
 ***
 
-##Class-Diagram
+## Class-Diagram
 ![Class Diagram](images/Class-Diagram.jpeg)
 
