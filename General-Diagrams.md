@@ -13,6 +13,8 @@
 ## Diagram-General-System-Architecture
 ![Architecture](images/Diagram-General-System-Architecture.png)
 
+***
+
 ##Class-Diagram
 ![Class Diagram](images/Class-Diagram.jpeg)
 
