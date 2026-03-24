@@ -104,15 +104,16 @@ Acceptance Criteria – Error Cases |  If the license plate field is empty, disp
 Review
 
 
-|Complete|The story clearly defines the actor (driver), action (start parking), business rules, validations, and receipt generation. It includes success and error cases|
+|Criterion|Comment|
 |------|------------|
-|Consistent|It is consistent with the overall flow of the parking system and does not contradict other stories|
-|Negotiable|You can adjust the calculation method (by hours/days), payment method, or receipt format without affecting the main objective|
-|Valuable|It provides direct value to users by allowing them to park legally and to the municipality by generating revenue|
-|Estimable|It has a defined scope (form, calculation, payment, and receipt), which allows for estimating the time and technical effort required|
-|Small|It is sufficiently limited to be developed in a sprint. It does not include complex external functionalities|
-|Testable|Acceptance criteria make it easy to validate functionality through functional and validation testing|
-|Autor|Juan Esteban Villota Zapata|
+|Complete||
+|Consistent||
+|Negotiable||
+|Valuable||
+|Estimable||
+|Small||
+|Testable||
+|Autor|@JuanVillota03|
 
 ***
 ## HU-005 - Parking time extension
@@ -128,15 +129,16 @@ Mockups |
 REVIEW
 
 
-Complete | Clearly describe the need to extend time, conditions for enabling the button, and error handling.
+|Criterion|Comment|
 |------|------------|
-Consistent | It is consistent with HU-004, as it depends on an active parking session that has already been initiated.
-Negotiable | Extension rules (time limits, fees, conditions) can be adjusted without changing the main objective.
-Valuable | Reduce fines and improve the user experience by allowing flexibility.
-Estimable | The scope is defined (button, additional calculation, time update, and payment).
-Small | It is a specific and complementary feature, suitable for an independent sprint.
-Testable | It can be validated by verifying time updates, correct calculations, and restrictions when expired.
-Autor | Juan Esteban Villota Zapata
+Complete || 
+Consistent ||
+Negotiable ||
+Valuable ||
+Estimable || 
+Small ||
+Testable ||
+Autor |@JuanVillota03|
 
 ***
 
@@ -152,16 +154,16 @@ Mockups |
 
 Review
 
-
-|Complete|Clearly define the actor (traffic officer), action (check license plate), and expected results with detailed error handling|
+|Criterion|Comment|
 |------|------------|
-|Consistent|It integrates correctly with payment and parking status histories|
-|Negotiable|The query method (manual or scan) can be modified without affecting the purpose.|
-|Valuable|Enables effective control and monitoring of the parking system|
-|Estimable|The scope is well defined (consultation, viewing, and registration)|
-|Small|It is a specific functionality that does not depend on additional complex modules|
-|Testable|You can test with different statuses (Active, Expired, Not registered) and format validations|
-|Autor|Juan Esteban Villota Zapata|
+|Complete||
+|Consistent||
+|Negotiable||
+|Valuable||
+|Estimable||
+|Small||
+|Testable||
+|Autor|@JuanVillota03|
 
 
 ***
@@ -178,15 +180,16 @@ Mockups |
 REVIEW
 
 
-Complete | It includes conditions for generation, storage, unique numbering, and notification, as well as multiple error cases.
+|Criterion|Comment|
 |------|------------|
-Consistent | It correctly relies on HU-006 to validate the status before generating the fine.
-Negotiable | Rules for numbering, notification, or formatting of the summons can be adjusted.
-Valuable | It generates legal control and regulatory compliance, as well as municipal revenue.
-Estimable | It has clear functionalities: status validation, unique number generation, and storage.
-Small | It focuses solely on the digital generation of fines.
-Testable | It can be validated by verifying that it is only generated with the status “Expired” and that the number is unique
-Autor | Juan Esteban Villota Zapata
+Complete ||
+Consistent || 
+Negotiable || 
+Valuable || 
+Estimable || 
+Small || 
+Testable || 
+Autor |@JuanVillota03|
 
 
 ***
