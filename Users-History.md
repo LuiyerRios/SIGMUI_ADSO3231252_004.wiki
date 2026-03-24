@@ -24,7 +24,7 @@
 |Users History| HU-001
 |Description|As a driver, I want to register in the system with my basic information and license plate number so that I can use the blue zone service.
 |Acceptance criteria|The user must enter their name, email address, and password<br> The email address cannot be empty.<br>-The password must be at least 8 characters long.<br>-The user must register at least one valid license plate.<br>-The system must validate the license plate format.<br>-Duplicate email addresses are not allowed.<br>-The system must send a registration confirmation.|
-|Error cases|- User: If the email already exists, the system should prevent registration and display: “Thisemail is already linked to an account.” -User: If the license plate does not comply with the regional format (e.g.,AAA123), display: “License plate format not recognized.”- System: If the email delivery service fails, the system should automatically retry or display a message: “Registration successful, but there was a problem sending the confirmation email. Please try again later.”-System: If the database crashes during the process, display: “We were unable to process your registration at this time. Please try again in a few minutes.”|
+|Error cases|- User: If the email already exists, the system should prevent registration and display: “Thisemail is already linked to an account.”<br> -User: If the license plate does not comply with the regional format (e.g.,AAA123), display: “License plate format not recognized.”<br>- System: If the email delivery service fails, the system should automatically retry or display a message: “Registration successful, but there was a problem sending the confirmation email. Please try again later.”<br>-System: If the database crashes during the process, display: “We were unable to process your registration at this time. Please try again in a few minutes.”|
 |Mockups||
 
 
@@ -39,7 +39,7 @@ Review
 |esteemed||
 |small||
 |Testable||
-Autor | Maicol Ocampo Ortiz
+Autor | Michael717-dot|
 
 ***
 
@@ -49,21 +49,21 @@ Autor | Maicol Ocampo Ortiz
 |Users History| HU-002
 |Description|As a driver, I want to log in with my email and password to access my active parking spots.|
 |Acceptance criteria|The system must validate credentials,If they are incorrect, display an error message,Allow password recovery,Keep sessions active during continuous use.
-|Error Cases|- User: If the user enters an incorrect password 5 times in a row, the system must lock the account for 15 minutes for security reasons.- User: If the email address entered does not exist in the system when attempting to recover a password, display: “There is no account associated with this email address.”- System: If the authentication service does not respond, display: “Error connecting to the security server. Please try again later.”-System: If the session expires due to inactivity but the user attempts to perform an action, the system should redirect them to the login page with the message: “Your session has expired. Please log in again.”
+|Error Cases|- User: If the user enters an incorrect password 5 times in a row, the system must lock the account for 15 minutes for security reasons.<br>- User: If the email address entered does not exist in the system when attempting to recover a password, display: “There is no account associated with this email address.”<br>- System: If the authentication service does not respond, display: “Error connecting to the security server. Please try again later.”<br>-System: If the session expires due to inactivity but the user attempts to perform an action, the system should redirect them to the login page with the message: “Your session has expired. Please log in again.”
 |Mockups||
 
 Revisión
 
 |Criterio|Comentario|
 |----|------------|
-|Complete|Includes credential validation, password recovery, lockout after failed attempts, session management, and system errors. Covers both success and failure scenarios.|
-|Consistent|It is consistent with HU-001, as it depends on previously registered users. It does not contradict any system rules.|
-|Negotiable|Allows you to technically define the authentication mechanism (JWT, sessions, OAuth), lockout time, and session duration without affecting the main purpose.|
-|Valuable|Allows users to access their active parking spaces, which is essential for using the service. Ensures security and access control.|
-|Esteemed|The criteria are clearly defined, facilitating implementation estimates for authentication, session control, and password recovery.|
-|Small|It is a specific and manageable feature within a sprint.|
-|Testable|You can test with correct and incorrect credentials, lockout after 5 attempts, session expiration, and password recovery.|
-Autor | Maicol Ocampo Ortiz
+|Complete||
+|Consistent||
+|Negotiable||
+|Valuable||
+|Esteemed||
+|Small||
+|Testable||
+Autor | Michael717-dot|
 
 ***
 ## HU-003 - Display of available areas
@@ -72,7 +72,7 @@ Autor | Maicol Ocampo Ortiz
 |Users History| HU-003
 |Description|As a driver, I want to see the available blue zones on a map so I can decide where to park.|
 |Acceptance criteria|Display map with defined areas, Indicate estimated occupancy (High, Medium, Low), Allow selection of area to view rates, Update availability in real time.|
-|Erros cases|-User: If the user has GPS disabled, the system should display a warning: “To view nearby areas, please enable your location” and center the map on a generic point in the city.  -System: If the Maps API fails to load, the system should display a message: “The map could not be loaded. Check your internet connection.” -System: If the real-time availability service fails, the zones should be displayed in gray with the message: “Occupancy information temporarily unavailable.”   -System: If the user is in an area without Blue Zone coverage, display a marker or warning: “There are no parking zones enabled at your current location.”|
+|Erros cases|-User: If the user has GPS disabled, the system should display a warning: “To view nearby areas, please enable your location” and center the map on a generic point in the city.<br>-System: If the Maps API fails to load, the system should display a message: “The map could not be loaded. Check your internet connection.”<br>-System: If the real-time availability service fails, the zones should be displayed in gray with the message: “Occupancy information temporarily unavailable.”<br>-System: If the user is in an area without Blue Zone coverage, display a marker or warning: “There are no parking zones enabled at your current location.”|
 |Mockups|Interactive mapa interactivo|
 
 
@@ -81,14 +81,14 @@ Review
 
 |Criterion|Comment|
 |----|------------|
-|Complete|Define map display, occupancy levels, rate queries, real-time updates, and multiple error cases (GPS, API, coverage, real-time service).|
-|Consistent|It is consistent with HU-004 (Start parking time), as the user needs to view zones before starting parking.|
-|Negotiable|The map technology (Google Maps, OpenStreetMap), update frequency, and how occupancy is displayed can be discussed without affecting the objective.|
-|Valuable|It allows users to make informed decisions about where to park, improving the experience and optimizing occupancy in areas.|
-|Esteemed|The scope is well defined: integration with map APIs, occupancy service, and rate visualization. This facilitates technical estimation.|
-|Small|It can be developed in a sprint. If it grows in complexity, the real-time update could be split off as a later enhancement.|
-|Testable|It can be validated by checking map loading, correct display of areas, occupancy updates, and response to defined failures.|
-Autor | Maicol Ocampo Ortiz
+|Complete||
+|Consistent||
+|Negotiable||
+|Valuable||
+|Esteemed||
+|Small||
+|Testable||
+Autor | Michael717-dot
 
 ***
 ## HU-004 - Start parking time
@@ -196,7 +196,7 @@ Autor |@JuanVillota03|
 --|--
 |Users History| HU-008
 |Description|As a municipal administrator, I want to see occupancy and revenue statistics by area to evaluate the system's performance.|
-|Acceptance criteria|- Allow filtering by date.- Export report in PDF or Excel format.|
+|Acceptance criteria|- Allow filtering by date.<br>- Export report in PDF or Excel format.|
 |Error Cases|No data exists for the selected period,Error in calculating average occupancy by zone,Incomplete data on arrivals/departures,Incorrect calculation formula,Performance issues Query too heavy Slow or frozen system|
 |Mockups||
 
@@ -211,4 +211,4 @@ Review
 |Estemed||
 |Small||
 |Testable||
-Autor | Maicol Ocampo Ortiz
+Autor | Michael717-dot
