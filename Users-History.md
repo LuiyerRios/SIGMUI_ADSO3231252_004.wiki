@@ -121,8 +121,8 @@ DETAILED HISTORIES |Parking Time Extension
 |------|------------|
 |Users History| HU-005
 Description | As a driver, I want to extend the parking time before it expires in order to avoid fines.
-Acceptance Criteria – Success Stories | The system must display the “Extend Time” button if the parking session is active. – Allow users to add additional time. – Recalculate the additional value automatically. – Confirm payment before applying the extension. – Update the new expiration time correctly.
-Acceptance Criteria – Error Cases | The extension button will not be available if the parking has already expired. – Zone configuration does not allow extensions. – Error calculating the additional value. – Failure in rate rules. – Error connecting to the rate service.
+Acceptance Criteria – Success Stories | The system must display the “Extend Time” button if the parking session is active. –<br> Allow users to add additional time. –<br> Recalculate the additional value automatically. –<br> Confirm payment before applying the extension. –<br> Update the new expiration time correctly
+Acceptance Criteria – Error Cases | The extension button will not be available if the parking has already expired. –<br> Zone configuration does not allow extensions. –<br> Error calculating the additional value. –<br> Failure in rate rules. –<br> Error connecting to the rate service.
 Mockups | 
 
 REVIEW
@@ -146,8 +146,8 @@ DETAILED HISTORIES | Verification by transit agent
 -- | -- 
 |Users History| HU-006
 Description | As a traffic officer, I want to check a vehicle's license plate to verify if it has an active payment
-Acceptance Criteria – Success Stories | The traffic officer will entry the license plate number - Display status: Active / Expired / Not registered - Display start and expiration times 
-Acceptance Criteria – Error Cases | Error when entering the license plate manually. The license plate contains invalid characters.  Empty field. Blank spaces at the beginning or end. Use of special characters not allowed - Connection error when checking status. Internet connection lost. Server timeout. Query service unavailable. Backend error 500- Error displaying start and end times Dates are not in a valid format Incorrect time zone End date is earlier than start date Date fields are empty
+Acceptance Criteria – Success Stories | The traffic officer will entry the license plate number -<br> Display status: Active / Expired / Not registered -<br> Display start and expiration times
+Acceptance Criteria – Error Cases | Error when entering the license plate manually. The license plate contains invalid characters. Empty field. Blank spaces at the beginning or end. Use of special characters not allowed -<br> Connection error when checking status. Internet connection lost. Server timeout. Query service unavailable. Backend error 500-<br> Error displaying start and end times Dates are not in a valid format Incorrect time zone End date is earlier than start date Date fields are empty
 Mockups |
 
 Review
@@ -171,8 +171,8 @@ DETAILED HISTORIES | DESCRIPTION
 Name | Digital fine generation
 |Users History| HU-007
 Description | As a traffic officer, I want to issue a digital ticket when a vehicle is expired, in order to enforce municipal regulations
-Acceptance Criteria – Success Stories | Only allow fines if status is “Overdue” - Generate unique violation number - Record date, time, and location - Send notification to user if registered - Save fine in system history
-Acceptance Criteria – Error Cases |  Attempt to issue a ticket when the status is not “Expired” The vehicle status is Active The status is Unregistered The status is invalid or unrecognized The status changed while the officer was generating the ticket - Error generating unique violation number Failure in numbering service Number collision (duplicate) Database error. Concurrency issues (two fines at the same time) - Error saving fine to history Database failure Write error History service unavailable Timeout when persisting information
+Acceptance Criteria – Success Stories | Only allow fines if status is “Overdue” -<br> Generate unique violation number -<br> Record date, time, and location -<br> Send notification to user if registered -<br> Save fine in system history
+Acceptance Criteria – Error Cases |  Attempt to issue a ticket when the status is not “Expired” The vehicle status is Active The status is Unregistered The status is invalid or unrecognized The status changed while the officer was generating the ticket -<br> Error generating unique violation number Failure in numbering service Number collision (duplicate) Database error. Concurrency issues (two fines at the same time) -<br> Error saving fine to history Database failure Write error History service unavailable Timeout when persisting information
 Mockups |
 
 REVIEW
