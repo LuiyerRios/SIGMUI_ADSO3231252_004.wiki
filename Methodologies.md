@@ -18,7 +18,7 @@ To ensure efficient development and version control, the team employs the follow
 ### 7.3 Work Team
 The development is a collaborative effort by the following team members:
 * **Luiyer Gamaliel Rios Blanco**
-* **Leandro Calvo López**
-* **Juan David Vinasco Perez**
+* **Sebastian Sanchez**
+* **Jhoan Sebastian Montoya**
 * **Juan Esteban Villota**
 * **Michael Stiven Ocampo**
