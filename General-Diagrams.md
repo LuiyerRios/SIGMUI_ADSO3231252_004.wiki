@@ -7,6 +7,8 @@ The following diagrams represent the structural and behavioral blueprints of the
 ## Deployment-diagram
 ![Deployment](images/Deployment-diagram.png)
 
+***
+
 ### Sequence Diagram (Registration & Reservation)
 * **Description:** Depicts the step-by-step interaction between the User, the Controller, and the Database for critical workflows.
 * **Purpose:** Validates the flow of the **JWT Authentication** and the business logic for real-time spot allocation.
@@ -21,12 +23,16 @@ The following diagrams represent the structural and behavioral blueprints of the
 ## MER
 ![MER](images/MER.png)
 
+***
+
 ### Use Case Diagram
 * **Description:** Illustrates the interactions between the **System Actors** (Admin, Operator, Citizen) and the platform's core functionalities.
 * **Purpose:** Defines the system's boundary and ensures all **Functional Requirements** are addressed for each user role.
 
 ## Sequence-Diagram1
 ![Sequence1](images/Sequence-Diagram1.png)
+
+***
 
 ### Architecture Diagram (N-Tier)
 * **Description:** This diagram illustrates the **N-Layer Architecture** of the system, separating concerns into Presentation (Web/Mobile), Logic (API Middleware), and Data layers.
@@ -35,12 +41,16 @@ The following diagrams represent the structural and behavioral blueprints of the
 ## Diagram-General-System-Architecture
 ![Architecture](images/Diagram-General-System-Architecture.png)
 
-### 5.7 Class Diagram
+***
+
+### Class Diagram
 * **Description:** This diagram defines the internal structure of the system by detailing the attributes and methods of each class, such as **User, Reservation, Zone, and Vehicle**, as well as their inheritance and association relationships.
 * **Purpose:** It serves as the primary blueprint for the **Implementation Phase**, guiding the construction of the Backend (Node.js/Java) and ensuring that the business logic follows Object-Oriented Programming (OOP) principles.
 
 ## Class-Diagram
 ![Class Diagram](images/Class-Diagram.jpeg)
+
+***
 
 ### Component Diagram
 * **Description:** Breaks down the system into functional modules such as the **Auth Module, Reservation Manager,** and **Payment Gateway**.
@@ -48,8 +58,5 @@ The following diagrams represent the structural and behavioral blueprints of the
 
 ## Components-Diagram
 ![Components Diagram](images/Components-Diagram.jpeg)
-
-
-
 
 
