@@ -2,8 +2,8 @@ Welcome to the SIGMUI_ADSO3231252_004 wiki!
 
 This is group number 4 of technologist ADSO3231252. Here you can see the roles assigned to each member.
 
-|Members|Name|mail|Phone number|Role|
-|-------|----|----|------------|---------|
+|Members|Name|mail|Phone number|Role|User Github Name|
+|-------|----|----|------------|---------|--------|
 |1|Luiyer Rios Blanco|blancomichel41@gmail.com|+57 322 5236336|Scrum Master-FullStack|
 |2|Michael Stiven Ocampo|ocampomichael97@gmail.com|+57 313 7212505|Frontend-Designer|
 |3|Juan Esteban Villota|Juanvillota98z@gmail.com|+57 314 5617131|Backend-Analyst|
