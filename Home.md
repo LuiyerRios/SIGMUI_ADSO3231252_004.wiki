@@ -4,7 +4,7 @@ This is group number 4 of technologist ADSO3231252. Here you can see the roles a
 
 |Members|Name|mail|Phone number|Role|GitHub username|
 |-------|----|----|------------|---------|--------|
-|1|Luiyer Rios Blanco|blancomichel41@gmail.com|+57 322 5236336|Scrum Master-FullStack|
+|1|Luiyer Rios Blanco|blancomichel41@gmail.com|+57 322 5236336|Scrum Master-FullStack|LuiyerRiosB_30|
 |2|Michael Stiven Ocampo|ocampomichael97@gmail.com|+57 313 7212505|Frontend-Designer|Michael717-dot|
 |3|Juan Esteban Villota|Juanvillota98z@gmail.com|+57 314 5617131|Backend-Analyst|JuanVillota03|
 |4|Jhoan Sebastian Montoya|jhoansebastiantapasco9@gmail.com|+57 312 7955997|Frontend-Designer|jhoansebastiantapasco9-blip|
