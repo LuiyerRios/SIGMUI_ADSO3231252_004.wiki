@@ -16,6 +16,8 @@ The following diagrams represent the structural and behavioral blueprints of the
 
 ![Sequence2](images/Sequence-Diagram2.png)
 
+***
+
 ### Entity-Relationship Diagram (ERD/MER)
 * **Description:** Represents the logical data structure, including core entities like **User, Vehicle, Zone, Reservation,** and **Payment**.
 * **Purpose:** Defines the relationships and constraints (PK/FK) required to maintain data integrity and support complex queries.
