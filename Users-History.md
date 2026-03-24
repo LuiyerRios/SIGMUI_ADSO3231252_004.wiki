@@ -23,7 +23,7 @@
 --|--
 |Users History| HU-001
 |Description|As a driver, I want to register in the system with my basic information and license plate number so that I can use the blue zone service.
-|Acceptance criteria|-The user must enter their name, email address, and password.-The email address cannot be empty.-The password must be at least 8 characters long.-The user must register at least one valid license plate.-The system must validate the license plate format.-Duplicate email addresses are not allowed.-The system must send a registration confirmation.|
+|Acceptance criteria|The user must enter their name, email address, and password The email address cannot be empty.-The password must be at least 8 characters long.-The user must register at least one valid license plate.-The system must validate the license plate format.-Duplicate email addresses are not allowed.-The system must send a registration confirmation.|
 |Error cases|- User: If the email already exists, the system should prevent registration and display: “Thisemail is already linked to an account.” -User: If the license plate does not comply with the regional format (e.g.,AAA123), display: “License plate format not recognized.”- System: If the email delivery service fails, the system should automatically retry or display a message: “Registration successful, but there was a problem sending the confirmation email. Please try again later.”-System: If the database crashes during the process, display: “We were unable to process your registration at this time. Please try again in a few minutes.”|
 |Mockups||
 
@@ -96,7 +96,7 @@ Name|Start parking time
 -- | --
 |Users History| HU-004
 Description | As a driver, I want to start the parking time, enter my license plate number, and select the zone to park legally and safely on the street.
-Acceptance Criteria – Success Stories | The license plate field is mandatory.- Mandatory selection of the parking zone.- Display the amount to be paid per hour or per day.- Allow users to choose how many hours or days they want to park.- Calculate the amount automatically.- Confirm payment automatically.- Generate a payment receipt after completing the above steps users will be able to download their receipt in PDF format
+Acceptance Criteria – Success Stories | The license plate field is mandatory, Mandatory selection of the parking zone.- Display the amount to be paid per hour or per day.- Allow users to choose how many hours or days they want to park.- Calculate the amount automatically.- Confirm payment automatically.- Generate a payment receipt after completing the above steps users will be able to download their receipt in PDF format
 Acceptance Criteria – Error Cases |  If the license plate field is empty, display a message stating that the license plate is mandatory.- If no zone is selected, display “You must select a parking zone.”- If the payment fails, display: “Payment error, please try again.”- Do not allow the user to continue if there are empty mandatory fields.
 |Mockups|
 
