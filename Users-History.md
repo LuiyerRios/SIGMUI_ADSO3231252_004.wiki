@@ -96,7 +96,7 @@ Name|Start parking time
 -- | --
 |Users History| HU-004
 Description | As a driver, I want to start the parking time, enter my license plate number, and select the zone to park legally and safely on the street.
-Acceptance Criteria – Success Stories | The license plate field is mandatory.- Mandatory selection of the parking zone.- Display the amount to be paid per hour or per day.- Allow users to choose how many hours or days they want to park.- Calculate the amount automatically.- Confirm payment automatically.- Generate a payment receipt after completing the above steps.
+Acceptance Criteria – Success Stories | The license plate field is mandatory.- Mandatory selection of the parking zone.- Display the amount to be paid per hour or per day.- Allow users to choose how many hours or days they want to park.- Calculate the amount automatically.- Confirm payment automatically.- Generate a payment receipt after completing the above steps users will be able to download their receipt in PDF format
 Acceptance Criteria – Error Cases |  If the license plate field is empty, display a message stating that the license plate is mandatory.- If no zone is selected, display “You must select a parking zone.”- If the payment fails, display: “Payment error, please try again.”- Do not allow the user to continue if there are empty mandatory fields.
 |Mockups|
 
@@ -117,9 +117,8 @@ Review
 
 ***
 ## HU-005 - Parking time extension
-DETAILED HISTORIES | DESCRIPTION
+DETAILED HISTORIES |Parking Time Extension 
 |------|------------|
-Name | Parking Time Extension
 |Users History| HU-005
 Description | As a driver, I want to extend the parking time before it expires in order to avoid fines.
 Acceptance Criteria – Success Stories | The system must display the “Extend Time” button if the parking session is active. – Allow users to add additional time. – Recalculate the additional value automatically. – Confirm payment before applying the extension. – Update the new expiration time correctly.
@@ -143,13 +142,12 @@ Autor |@JuanVillota03|
 ***
 
 ## HU-006 - Verification by transit agent
-DETAILED HISTORIES | DESCRIPTION
--- | --
-Name | Verification by transit agent
+DETAILED HISTORIES | Verification by transit agent
+-- | -- 
 |Users History| HU-006
 Description | As a traffic officer, I want to check a vehicle's license plate to verify if it has an active payment
-Acceptance Criteria – Success Stories | Allow entry or scan license plate - Display status: Active / Expired / Not registered - Display start and expiration times - Record query in the system
-Acceptance Criteria – Error Cases |  Error when entering the license plate manually. The license plate contains invalid characters.  Empty field. Blank spaces at the beginning or end. Use of special characters not allowed - Connection error when checking status. Internet connection lost. Server timeout. Query service unavailable. Backend error 500- Error displaying start and end times Dates are not in a valid format Incorrect time zone End date is earlier than start date Date fields are empty
+Acceptance Criteria – Success Stories | The traffic officer will entry the license plate number - Display status: Active / Expired / Not registered - Display start and expiration times 
+Acceptance Criteria – Error Cases | Error when entering the license plate manually. The license plate contains invalid characters.  Empty field. Blank spaces at the beginning or end. Use of special characters not allowed - Connection error when checking status. Internet connection lost. Server timeout. Query service unavailable. Backend error 500- Error displaying start and end times Dates are not in a valid format Incorrect time zone End date is earlier than start date Date fields are empty
 Mockups |
 
 Review
@@ -173,7 +171,7 @@ DETAILED HISTORIES | DESCRIPTION
 Name | Digital fine generation
 |Users History| HU-007
 Description | As a traffic officer, I want to issue a digital ticket when a vehicle is expired, in order to enforce municipal regulations
-Acceptance Criteria – Success Stories | Only allow fines if status is “Overdue.” - Generate unique violation number - Record date, time, and location - Send notification to user if registered - Save fine in system history
+Acceptance Criteria – Success Stories | Only allow fines if status is “Overdue” - Generate unique violation number - Record date, time, and location - Send notification to user if registered - Save fine in system history
 Acceptance Criteria – Error Cases |  Attempt to issue a ticket when the status is not “Expired” The vehicle status is Active The status is Unregistered The status is invalid or unrecognized The status changed while the officer was generating the ticket - Error generating unique violation number Failure in numbering service Number collision (duplicate) Database error. Concurrency issues (two fines at the same time) - Error saving fine to history Database failure Write error History service unavailable Timeout when persisting information
 Mockups |
 
@@ -199,18 +197,18 @@ Autor |@JuanVillota03|
 |Users History| HU-008
 |Description|As a municipal administrator, I want to see occupancy and revenue statistics by area to evaluate the system's performance.|
 |Acceptance criteria|- Allow filtering by date.- Export report in PDF or Excel format.|
-|Error Cases|Error displaying daily, weekly, or monthly income. No data exists for the selected period Error in calculating average occupancy by zone. Incomplete data on arrivals/departures. Incorrect calculation formula.Performance issues Query too heavy Slow or frozen system Error due to high memory consumption.|
+|Error Cases|No data exists for the selected period,Error in calculating average occupancy by zone,Incomplete data on arrivals/departures,Incorrect calculation formula,Performance issues Query too heavy Slow or frozen system Error due to high memory consumption.|
 |Mockups|Web panel with graphs and filters.|
 
 Review
 
 |Criterion|Comment|
 |----|------------|
-|Complete|Define specific metrics (revenue, occupancy, filters, and export) with possible system errors.|
-|Consistent|It is consistent with operational histories, as it uses the data generated by them.|
-|Negotiable|Indicators, export formats, or graphical displays can be adjusted.|
-|Valuable|Enables strategic decision-making based on real data.|
-|Estemed|The scope includes reports, filters, and exporting, which facilitates technical planning.|
-|Small|It can be divided into modules (graphs, filters, export) if required, but it is manageable.|
-|Testable|You can validate by comparing results with stored data and verifying correct exports.|
+|Complete||
+|Consistent||
+|Negotiable||
+|Valuable||
+|Estemed||
+|Small||
+|Testable||
 Autor | Maicol Ocampo Ortiz
