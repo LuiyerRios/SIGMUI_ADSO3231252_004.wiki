@@ -27,6 +27,7 @@
 |Error cases|- User: If the email already exists, the system should prevent registration and display: “Thisemail is already linked to an account.”<br> -User: If the license plate does not comply with the regional format (e.g.,AAA123), display: “License plate format not recognized.”<br>- System: If the email delivery service fails, the system should automatically retry or display a message: “Registration successful, but there was a problem sending the confirmation email. Please try again later.”<br>-System: If the database crashes during the process, display: “We were unable to process your registration at this time. Please try again in a few minutes.”|
 | Mockups | ![Sign Up](https://raw.githubusercontent.com/LuiyerRios/SIGMUI_ADSO3231252_004/main/Sign_up.png) |
 Autor | @Michael717-dot|
+
 Review
 
 |Criterion|Comment|
@@ -98,9 +99,8 @@ Name|Start parking time
 Description | As a driver, I want to start the parking time, enter my license plate number, and select the zone to park legally and safely on the street.
 Acceptance Criteria – Success Stories |-The license plate field is mandatory <br> -Mandatory selection of the parking zone <br> -Display the amount to be paid per hour or per day <br> -Allow users to choose how many hours or days they want to park <br>-Calculate the amount automatically <br> -Confirm payment automatically <br> -Generate a payment receipt after completing the above steps users will be able to download their receipt in PDF format
 Acceptance Criteria – Error Cases | -If the license plate field is empty, display a message stating that the license plate is mandatory <br> - If no zone is selected, display “You must select a parking zone” <br> -If the payment fails, display: “Payment error, please try again” <br> - Do not allow the user to continue if there are empty mandatory fields|
-|Autor|@JuanVillota03|
 |Mockups|
-
+|Autor|@JuanVillota03|
 
 Review
 
@@ -152,6 +152,7 @@ Acceptance Criteria – Success Stories |-The traffic officer will entry the lic
 Acceptance Criteria – Error Cases |-Error when entering the license plate manually The license plate contains invalid characters. -Empty field Blank spaces at the beginning or end. <br> -Use of special characters not allowed <br> -Connection error when checking status <br> -Internet connection lost Server timeout <br> -Query service unavailable Backend error 500<br> -Error displaying start and end times Dates are not in a valid format Incorrect time zone End date is earlier than start date Date fields are empty
 Mockups |
 |Autor|@JuanVillota03|
+
 Review
 
 |Criterion|Comment|
@@ -202,6 +203,7 @@ Testable ||
 |Error Cases|-No data exists for the selected period.<br>-Error in calculating average occupancy by zone.<br>-Incomplete data on arrivals/departures.<br>-Incorrect calculation formula.<br>-Performance issues Query too heavy Slow or frozen system.|
 |Mockups||
 Autor |@Michael717-dot
+
 Review
 
 |Criterion|Comment|
