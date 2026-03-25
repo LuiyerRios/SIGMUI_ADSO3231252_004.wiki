@@ -129,7 +129,7 @@ Acceptance Criteria – Error Cases |-The extension button will not be available
 Mockups |
 Autor |@JuanVillota03| 
 
-REVIEW
+Review
 
 
 |Criterion|Comment|
@@ -180,8 +180,8 @@ Acceptance Criteria – Success Stories | -Only allow fines if status is “Over
 Acceptance Criteria – Error Cases | -Attempt to issue a ticket when the status is not “Expired” The vehicle status is Active The status is Unregistered The status is invalid or unrecognized The status changed while the officer was generating the ticket <br> -Error generating unique violation number Failure in numbering service Number collision (duplicate) Database error. <br> -Concurrency issues (two fines at the same time) <br> -Error saving fine to history Database failure Write error History service unavailable Timeout when persisting information
 Mockups |
 Autor |@JuanVillota03|
-REVIEW
 
+Review
 
 |Criterion|Comment|
 |------|------------|
