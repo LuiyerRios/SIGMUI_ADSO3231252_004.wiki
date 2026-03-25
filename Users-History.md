@@ -26,7 +26,7 @@
 |Acceptance criteria|-The user must enter their name, email address, and password<br> -The email address cannot be empty.<br>-The password must be at least 8 characters long.<br>-The user must register at least one valid license plate.<br>-The system must validate the license plate format.<br>-Duplicate email addresses are not allowed.<br>-The system must send a registration confirmation.|
 |Error cases|- User: If the email already exists, the system should prevent registration and display: “Thisemail is already linked to an account.”<br> -User: If the license plate does not comply with the regional format (e.g.,AAA123), display: “License plate format not recognized.”<br>- System: If the email delivery service fails, the system should automatically retry or display a message: “Registration successful, but there was a problem sending the confirmation email. Please try again later.”<br>-System: If the database crashes during the process, display: “We were unable to process your registration at this time. Please try again in a few minutes.”|
 | Mockups | ![Sign Up](https://raw.githubusercontent.com/LuiyerRios/SIGMUI_ADSO3231252_004/main/Sign_up.png) |
-
+Autor | @Michael717-dot|
 Review
 
 |Criterion|Comment|
@@ -38,7 +38,7 @@ Review
 |esteemed||
 |small||
 |Testable||
-Autor | @Michael717-dot|
+
 
 ***
 
@@ -50,6 +50,7 @@ Autor | @Michael717-dot|
 |Acceptance criteria|The system must validate credentials,If they are incorrect, display an error message,Allow password recovery,Keep sessions active during continuous use.
 |Error Cases|- User: If the user enters an incorrect password 5 times in a row, the system must lock the account for 15 minutes for security reasons.<br>- User: If the email address entered does not exist in the system when attempting to recover a password, display: “There is no account associated with this email address.”<br>- System: If the authentication service does not respond, display: “Error connecting to the security server. Please try again later.”<br>-System: If the session expires due to inactivity but the user attempts to perform an action, the system should redirect them to the login page with the message: “Your session has expired. Please log in again.”
 |Mockups||
+Autor | @Michael717-dot|
 
 Revisión
 
@@ -62,7 +63,7 @@ Revisión
 |Esteemed||
 |Small||
 |Testable||
-Autor | @Michael717-dot|
+
 
 ***
 ## HU-003 - Display of available areas
@@ -72,8 +73,8 @@ Autor | @Michael717-dot|
 |Description|As a driver, I want to see the available blue zones on a map so I can decide where to park.|
 |Acceptance criteria|Display map with defined areas, Indicate estimated occupancy (High, Medium, Low), Allow selection of area to view rates, Update availability in real time.|
 |Erros cases|-User: If the user has GPS disabled, the system should display a warning: “To view nearby areas, please enable your location” and center the map on a generic point in the city.<br>-System: If the Maps API fails to load, the system should display a message: “The map could not be loaded. Check your internet connection.”<br>-System: If the real-time availability service fails, the zones should be displayed in gray with the message: “Occupancy information temporarily unavailable.”<br>-System: If the user is in an area without Blue Zone coverage, display a marker or warning: “There are no parking zones enabled at your current location.”|
-|Mockups|Interactive mapa interactivo|
-
+|Mockups||
+Autor | @Michael717-dot
 
 Review
 
@@ -87,7 +88,7 @@ Review
 |Esteemed||
 |Small||
 |Testable||
-Autor | @Michael717-dot
+
 
 ***
 ## HU-004 - Start parking time
@@ -97,6 +98,7 @@ Name|Start parking time
 Description | As a driver, I want to start the parking time, enter my license plate number, and select the zone to park legally and safely on the street.
 Acceptance Criteria – Success Stories |-The license plate field is mandatory <br> -Mandatory selection of the parking zone <br> -Display the amount to be paid per hour or per day <br> -Allow users to choose how many hours or days they want to park <br>-Calculate the amount automatically <br> -Confirm payment automatically <br> -Generate a payment receipt after completing the above steps users will be able to download their receipt in PDF format
 Acceptance Criteria – Error Cases | -If the license plate field is empty, display a message stating that the license plate is mandatory <br> - If no zone is selected, display “You must select a parking zone” <br> -If the payment fails, display: “Payment error, please try again” <br> - Do not allow the user to continue if there are empty mandatory fields|
+|Autor|@JuanVillota03|
 |Mockups|
 
 
@@ -112,7 +114,7 @@ Review
 |Estimable||
 |Small||
 |Testable||
-|Autor|@JuanVillota03|
+
 
 ***
 ## HU-005 - Parking time extension
@@ -122,7 +124,8 @@ DETAILED HISTORIES |Parking Time Extension
 Description | As a driver, I want to extend the parking time before it expires in order to avoid fines.
 Acceptance Criteria – Success Stories |-The system must display the “Extend Time” button if the parking session is active <br> -Allow users to add additional time <br> -Recalculate the additional value automatically <br> - Confirm payment before applying the extension <br> -Update the new expiration time correctly
 Acceptance Criteria – Error Cases |-The extension button will not be available if the parking has already expired <br> -Zone configuration does not allow extensions <br> -Error calculating the additional value <br> -Failure in rate rules <br> - Error connecting to the rate service.
-Mockups | 
+Mockups |
+Autor |@JuanVillota03| 
 
 REVIEW
 
@@ -136,7 +139,7 @@ Valuable ||
 Estimable || 
 Small ||
 Testable ||
-Autor |@JuanVillota03|
+
 
 ***
 
@@ -148,7 +151,7 @@ Description | As a traffic officer, I want to check a vehicle's license plate to
 Acceptance Criteria – Success Stories |-The traffic officer will entry the license plate number <br> -Display status: Active / Expired / Not registered <br> -Display start and expiration times
 Acceptance Criteria – Error Cases |-Error when entering the license plate manually The license plate contains invalid characters. -Empty field Blank spaces at the beginning or end. <br> -Use of special characters not allowed <br> -Connection error when checking status <br> -Internet connection lost Server timeout <br> -Query service unavailable Backend error 500<br> -Error displaying start and end times Dates are not in a valid format Incorrect time zone End date is earlier than start date Date fields are empty
 Mockups |
-
+|Autor|@JuanVillota03|
 Review
 
 |Criterion|Comment|
@@ -160,7 +163,7 @@ Review
 |Estimable||
 |Small||
 |Testable||
-|Autor|@JuanVillota03|
+
 
 
 ***
@@ -173,7 +176,7 @@ Description | As a traffic officer, I want to issue a digital ticket when a vehi
 Acceptance Criteria – Success Stories | -Only allow fines if status is “Overdue” <br> -Generate unique violation number <br> -Record date, time, and location <br> -Send notification to user if registered <br> -Save fine in system history
 Acceptance Criteria – Error Cases | -Attempt to issue a ticket when the status is not “Expired” The vehicle status is Active The status is Unregistered The status is invalid or unrecognized The status changed while the officer was generating the ticket <br> -Error generating unique violation number Failure in numbering service Number collision (duplicate) Database error. <br> -Concurrency issues (two fines at the same time) <br> -Error saving fine to history Database failure Write error History service unavailable Timeout when persisting information
 Mockups |
-
+Autor |@JuanVillota03|
 REVIEW
 
 
@@ -186,7 +189,7 @@ Valuable ||
 Estimable || 
 Small || 
 Testable || 
-Autor |@JuanVillota03|
+
 
 
 ***
@@ -198,7 +201,7 @@ Autor |@JuanVillota03|
 |Acceptance criteria|- Allow filtering by date.<br>- Export report in PDF or Excel format.|
 |Error Cases|-No data exists for the selected period.<br>-Error in calculating average occupancy by zone.<br>-Incomplete data on arrivals/departures.<br>-Incorrect calculation formula.<br>-Performance issues Query too heavy Slow or frozen system.|
 |Mockups||
-
+Autor |@Michael717-dot
 Review
 
 |Criterion|Comment|
@@ -210,4 +213,3 @@ Review
 |Estemed||
 |Small||
 |Testable||
-Autor |@Michael717-dot
