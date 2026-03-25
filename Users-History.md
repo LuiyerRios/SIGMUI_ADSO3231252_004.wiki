@@ -4,14 +4,14 @@
 
 | HISTORY | DESCRIPTION | RESPONSIBLE |
 |--------|------------|-------------|
-| [HU-001](#hu-001---user-sign-up) | User sign up | Maicol Ocampo |
-| [HU-002](#hu-002---user-sign-in) | User sign in | Maicol Ocampo |
-| [HU-003](#hu-003---display-of-available-areas) | Display of available areas | Maicol Ocampo |
-| [HU-004](#hu-004---start-parking-time) | Start parking time | Juan Villota |
-| [HU-005](#hu-005---parking-time-extension) | Parking time extension | Juan Villota |
-| [HU-006](#hu-006---verification-by-transit-agent) | Verification by transit agent | Juan Villota |
-| [HU-007](#hu-007---digital-fine-generation) | Digital fine generation | Juan Villota |
-| [HU-008](#hu-008---municipal-administrative-dashboard) | Municipal administrative dashboard | Maicol Ocampo |
+| [HU-001](#hu-001---user-sign-up) | User sign up | @Michael717-dot |
+| [HU-002](#hu-002---user-sign-in) | User sign in | @Michael717-dot |
+| [HU-003](#hu-003---display-of-available-areas) | Display of available areas | @Michael717-dot |
+| [HU-004](#hu-004---start-parking-time) | Start parking time | @JuanVillota03 |
+| [HU-005](#hu-005---parking-time-extension) | Parking time extension | @JuanVillota03 |
+| [HU-006](#hu-006---verification-by-transit-agent) | Verification by transit agent | @JuanVillota03 |
+| [HU-007](#hu-007---digital-fine-generation) | Digital fine generation | @JuanVillota03 |
+| [HU-008](#hu-008---municipal-administrative-dashboard) | Municipal administrative dashboard | @Michael717-dot |
 
 ---
 
