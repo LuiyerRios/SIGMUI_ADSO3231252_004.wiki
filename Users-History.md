@@ -25,7 +25,7 @@
 |Description|As a driver, I want to register in the system with my basic information and license plate number so that I can use the blue zone service.
 |Acceptance criteria|-The user must enter their name, email address, and password<br> -The email address cannot be empty.<br>-The password must be at least 8 characters long.<br>-The user must register at least one valid license plate.<br>-The system must validate the license plate format.<br>-Duplicate email addresses are not allowed.<br>-The system must send a registration confirmation.|
 |Error cases|- User: If the email already exists, the system should prevent registration and display: “Thisemail is already linked to an account.”<br> -User: If the license plate does not comply with the regional format (e.g.,AAA123), display: “License plate format not recognized.”<br>- System: If the email delivery service fails, the system should automatically retry or display a message: “Registration successful, but there was a problem sending the confirmation email. Please try again later.”<br>-System: If the database crashes during the process, display: “We were unable to process your registration at this time. Please try again in a few minutes.”|
-|Mockups|[Ver diseño en Figma](https://www.figma.com/design/lEXWlRrO7LtJpGlI9A8aTs/Mockups-Histories-website?node-id=6-46&t=MpDAHf2FIm98z5zX-4)|
+|Mockups|![Sign Up](https://github.com/LuiyerRios/SIGMUI_ADSO3231252_004/pull/3/changes/a50b90adbf3d7a32976697e26c7df78af3320937#diff-d0fb884a12c6a68d5b1ed039dead94d2b4950bcf7a3af18d2d561631337f0175)|
 
 
 Review
