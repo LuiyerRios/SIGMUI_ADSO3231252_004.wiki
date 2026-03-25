@@ -179,7 +179,7 @@ Name | Digital fine generation
 Description | As a traffic officer, I want to issue a digital ticket when a vehicle is expired, in order to enforce municipal regulations
 Acceptance Criteria – Success Stories | -Only allow fines if status is “Overdue” <br> -Generate unique violation number <br> -Record date, time, and location <br> -Send notification to user if registered <br> -Save fine in system history
 Acceptance Criteria – Error Cases | -Attempt to issue a ticket when the status is not “Expired” The vehicle status is Active The status is Unregistered The status is invalid or unrecognized The status changed while the officer was generating the ticket <br> -Error generating unique violation number Failure in numbering service Number collision (duplicate) Database error. <br> -Concurrency issues (two fines at the same time) <br> -Error saving fine to history Database failure Write error History service unavailable Timeout when persisting information
-Mockups |
+|Mockups | <img width="637" height="537" alt="7" src="https://github.com/user-attachments/assets/a4ae49c3-6790-49a3-9ba9-1087594900e4" />|
 Autor |@JuanVillota03|
 
 Review
