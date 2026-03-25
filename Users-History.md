@@ -153,7 +153,7 @@ DETAILED HISTORIES | Verification by transit agent
 Description | As a traffic officer, I want to check a vehicle's license plate to verify if it has an active payment
 Acceptance Criteria – Success Stories |-The traffic officer will entry the license plate number <br> -Display status: Active / Expired / Not registered <br> -Display start and expiration times
 Acceptance Criteria – Error Cases |-Error when entering the license plate manually The license plate contains invalid characters. -Empty field Blank spaces at the beginning or end. <br> -Use of special characters not allowed <br> -Connection error when checking status <br> -Internet connection lost Server timeout <br> -Query service unavailable Backend error 500<br> -Error displaying start and end times Dates are not in a valid format Incorrect time zone End date is earlier than start date Date fields are empty
-Mockups |
+|Mockups | <img width="616" height="574" alt="6" src="https://github.com/user-attachments/assets/69a077c3-2b60-4a95-a298-2c157448f244" />  |
 |Autor|@JuanVillota03|
 
 Review
