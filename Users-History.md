@@ -76,7 +76,9 @@ Revisión
 |Description|As a driver, I want to see the available blue zones on a map so I can decide where to park.|
 |Acceptance criteria|Display map with defined areas, Indicate estimated occupancy (High, Medium, Low), Allow selection of area to view rates, Update availability in real time.|
 |Erros cases|-User: If the user has GPS disabled, the system should display a warning: “To view nearby areas, please enable your location” and center the map on a generic point in the city.<br>-System: If the Maps API fails to load, the system should display a message: “The map could not be loaded. Check your internet connection.”<br>-System: If the real-time availability service fails, the zones should be displayed in gray with the message: “Occupancy information temporarily unavailable.”<br>-System: If the user is in an area without Blue Zone coverage, display a marker or warning: “There are no parking zones enabled at your current location.”|
-|Mockups||
+|Mockups|   
+<img width="637" height="542" alt="2" src="https://github.com/user-attachments/assets/dde601f5-13f8-404f-a307-fab016c61fb2" />
+ |
 Autor | @Michael717-dot
 
 Review
@@ -101,8 +103,8 @@ Name|Start parking time
 Description | As a driver, I want to start the parking time, enter my license plate number, and select the zone to park legally and safely on the street.
 Acceptance Criteria – Success Stories |-The license plate field is mandatory <br> -Mandatory selection of the parking zone <br> -Display the amount to be paid per hour or per day <br> -Allow users to choose how many hours or days they want to park <br>-Calculate the amount automatically <br> -Confirm payment automatically <br> -Generate a payment receipt after completing the above steps users will be able to download their receipt in PDF format
 Acceptance Criteria – Error Cases | -If the license plate field is empty, display a message stating that the license plate is mandatory <br> - If no zone is selected, display “You must select a parking zone” <br> -If the payment fails, display: “Payment error, please try again” <br> - Do not allow the user to continue if there are empty mandatory fields|
-|Mockups|
-|Autor|@JuanVillota03|
+|Mockups| <img width="638" height="539" alt="3" src="https://github.com/user-attachments/assets/31720611-8989-4116-b494-caed0e6d0e20" /> |
+Autor|@JuanVillota03|
 
 Review
 
