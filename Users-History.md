@@ -39,7 +39,7 @@ Review
 |esteemed||
 |small||
 |Testable||
-Autor | Michael717-dot|
+Autor | @Michael717-dot|
 
 ***
 
@@ -63,7 +63,7 @@ Revisión
 |Esteemed||
 |Small||
 |Testable||
-Autor | Michael717-dot|
+Autor | @Michael717-dot|
 
 ***
 ## HU-003 - Display of available areas
@@ -88,7 +88,7 @@ Review
 |Esteemed||
 |Small||
 |Testable||
-Autor | Michael717-dot
+Autor | @Michael717-dot
 
 ***
 ## HU-004 - Start parking time
@@ -211,4 +211,4 @@ Review
 |Estemed||
 |Small||
 |Testable||
-Autor | Michael717-dot
+Autor |@Michael717-dot
