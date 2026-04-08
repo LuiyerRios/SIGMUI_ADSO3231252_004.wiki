@@ -12,6 +12,7 @@
 | [HU-007](#hu-007---digital-fine-generation) | Digital fine generation | @JuanVillota03 |
 | [HU-008](#hu-008---municipal-administrative-dashboard) | Municipal administrative dashboard | @Michael717-dot |
 | [HU-009](#hu-009---Forgot-your-password) | Forgot your password |@LuiyerRiosB_30|
+| [HU-010](#hu-010---Administrative-Parking-Menu) | Administrative Parking Menu |@LuiyerRiosB_30|
 ---
 
 
@@ -241,3 +242,26 @@ Review
 |Estemed||
 |Small||
 |Testable||
+
+## HU-010 - Administrative Parking Menu
+
+| Name | Administrative Parking Menu |
+|------|-----------------------------|
+| Users History | HU-010 |
+| Description | As an administrator, I want to access an administrative parking menu so that I can manage parking spaces, users, and system settings efficiently within the platform. |
+| Acceptance criteria | - The system must allow access only to users with administrator role<br>- The system must display the administrative menu after login<br>- The menu must include options to manage parking spaces<br>- The menu must include options to manage users<br>- The menu must allow viewing parking status (occupied/available)<br>- The system must allow updating parking information<br>- The system must reflect changes in real time or after refresh<br>- The administrator must be able to navigate easily between options |
+| Error Cases | - A non-admin user tries to access the administrative menu<br>- The administrative menu fails to load<br>- The system cannot retrieve parking data<br>- Connection or server error occurs<br>- Unauthorized access attempt detected<br>- Changes cannot be saved due to system failure |
+| Mockups ||
+| Author |@LuiyerRiosB_30|
+
+### Review
+
+| Criterion | Comment |
+|----------|---------|
+| Complete |
+| Consistent | 
+| Negotiable | 
+| Valuable |
+| Estimated |
+| Small |
+| Testable |
