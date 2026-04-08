@@ -12,7 +12,7 @@
 | [HU-006](#hu-006---verification-by-transit-agent) | Verification by transit agent | @JuanVillota03 |
 | [HU-007](#hu-007---digital-fine-generation) | Digital fine generation | @JuanVillota03 |
 | [HU-008](#hu-008---municipal-administrative-dashboard) | Municipal administrative dashboard | @Michael717-dot |
-
+| [HU-009](#hu-009---Forgot-your-password) | Forgot your password |@LuiyerRiosB_30|
 ---
 
 
