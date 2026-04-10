@@ -78,7 +78,7 @@ Revisión
 |Description|As a driver, I want to see the available blue zones on a map so I can decide where to park.|
 |Acceptance criteria|Display map with defined areas, Indicate estimated occupancy (High, Medium, Low), Allow selection of area to view rates, Update availability in real time.|
 |Erros cases|-User: If the user has GPS disabled, the system should display a warning: “To view nearby areas, please enable your location” and center the map on a generic point in the city.<br>-System: If the Maps API fails to load, the system should display a message: “The map could not be loaded. Check your internet connection.”<br>-System: If the real-time availability service fails, the zones should be displayed in gray with the message: “Occupancy information temporarily unavailable.”<br>-System: If the user is in an area without Blue Zone coverage, display a marker or warning: “There are no parking zones enabled at your current location.”|
-|Mockups| <img width="637" height="542" alt="2" src="https://github.com/user-attachments/assets/dde601f5-13f8-404f-a307-fab016c61fb2" />|
+|Mockups|<img width="457" height="387" alt="Captura de pantalla 2026-04-10 161901" src="https://github.com/user-attachments/assets/bc96b152-718e-4d10-9954-00482bf5650a" />|
 Autor | @Michael717-dot
 
 Review
@@ -253,7 +253,7 @@ Review
 | Description | As an administrator, I want to access an administrative parking menu so that I can manage parking spaces, users, and system settings efficiently within the platform. |
 | Acceptance criteria | - The system must allow access only to users with administrator role<br>- The system must display the administrative menu after login<br>- The menu must include options to manage parking spaces<br>- The menu must include options to manage users<br>- The menu must allow viewing parking status (occupied/available)<br>- The system must allow updating parking information<br>- The system must reflect changes in real time or after refresh<br>- The administrator must be able to navigate easily between options |
 | Error Cases | - A non-admin user tries to access the administrative menu<br>- The administrative menu fails to load<br>- The system cannot retrieve parking data<br>- Connection or server error occurs<br>- Unauthorized access attempt detected<br>- Changes cannot be saved due to system failure |
-| Mockups |<img width="522" height="439" alt="Captura de pantalla 2026-04-09 154901" src="https://github.com/user-attachments/assets/e59ba21e-b051-4eee-9079-d336c27ee493" />|
+| Mockups |<img width="480" height="428" alt="Captura de pantalla 2026-04-10 162033" src="https://github.com/user-attachments/assets/715afef6-c5a9-4474-aaf3-3c7000c3a4e3" />|
 | Author |@LuiyerRiosB_30|
 
 ### Review
