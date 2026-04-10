@@ -253,7 +253,7 @@ Review
 | Description | As an administrator, I want to access an administrative parking menu so that I can manage parking spaces, users, and system settings efficiently within the platform. |
 | Acceptance criteria | - The system must allow access only to users with administrator role<br>- The system must display the administrative menu after login<br>- The menu must include options to manage parking spaces<br>- The menu must include options to manage users<br>- The menu must allow viewing parking status (occupied/available)<br>- The system must allow updating parking information<br>- The system must reflect changes in real time or after refresh<br>- The administrator must be able to navigate easily between options |
 | Error Cases | - A non-admin user tries to access the administrative menu<br>- The administrative menu fails to load<br>- The system cannot retrieve parking data<br>- Connection or server error occurs<br>- Unauthorized access attempt detected<br>- Changes cannot be saved due to system failure |
-| Mockups ||
+| Mockups |<img width="522" height="439" alt="Captura de pantalla 2026-04-09 154901" src="https://github.com/user-attachments/assets/e59ba21e-b051-4eee-9079-d336c27ee493" />|
 | Author |@LuiyerRiosB_30|
 
 ### Review
