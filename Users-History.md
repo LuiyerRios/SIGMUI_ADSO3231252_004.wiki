@@ -206,8 +206,8 @@ Testable ||
 |Description|As a municipal administrator, I want to see occupancy and revenue statistics by area to evaluate the system's performance.|
 |Acceptance criteria|- Allow filtering by date.<br>- Export report in PDF or Excel format.|
 |Error Cases|-No data exists for the selected period.<br>-Incomplete data on arrivals/departures.<br>-Performance issues Query too heavy Slow or frozen system.|
-|Mockups|<img width="743" height="489"src="https://github.com/user-attachments/assets/b0adc189-358b-4e18-900e-a782e1913d0b" />|
-Autor |@Michael717-dot
+|Mockups|<img width="743" height="489"src="https://github.com/user-attachments/assets/b0adc189-358b-4e18-900e-a782e1913d0b"/>|
+|Autor |@Michael717-dot|
 
 Review
 
