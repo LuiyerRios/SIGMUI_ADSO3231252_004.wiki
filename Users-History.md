@@ -129,7 +129,7 @@ Description | As a driver, I want to extend the parking time before it expires i
 Acceptance Criteria – Success Stories |-The system must display the “Extend Time” button if the parking session is active <br> -Allow users to add additional time <br> -Recalculate the additional value automatically <br> - Confirm payment before applying the extension <br> -Update the new expiration time correctly
 Acceptance
  Criteria – Error Cases |-The extension button will not be available if the parking has already expired <br> -Zone configuration does not allow extensions <br> -Error calculating the additional value <br> -Failure in rate rules <br> - Error connecting to the rate service.
-|Mockups |  <img width="634" height="538" alt="4" src="https://github.com/user-attachments/assets/6e276142-8ab7-4029-bf09-cb8c6200d735" />  |
+|Mockups |  <img width="639" height="540" alt="2" src="https://github.com/user-attachments/assets/f803a826-7c1d-43b0-868a-ffaec0adc63d" />  |
 Autor |@JuanVillota03| 
 
 Review
@@ -155,7 +155,7 @@ DETAILED HISTORIES | Verification by transit agent
 Description | As a traffic officer, I want to check a vehicle's license plate to verify if it has an active payment
 Acceptance Criteria – Success Stories |-The traffic officer will entry the license plate number <br> -Display status: Active / Expired / Not registered <br> -Display start and expiration times
 Acceptance Criteria – Error Cases |-Error when entering the license plate manually The license plate contains invalid characters. -Empty field Blank spaces at the beginning or end. <br> -Use of special characters not allowed <br> -Connection error when checking status <br> -Internet connection lost Server timeout <br> -Query service unavailable Backend error 500<br> -Error displaying start and end times Dates are not in a valid format Incorrect time zone End date is earlier than start date Date fields are empty
-|Mockups | <img width="616" height="574" alt="6" src="https://github.com/user-attachments/assets/69a077c3-2b60-4a95-a298-2c157448f244" />  |
+|Mockups | <img width="610" height="568" alt="3" src="https://github.com/user-attachments/assets/949890a7-a9b7-46fd-b177-4f111bb68e0c" />  |
 |Autor|@JuanVillota03|
 
 Review
@@ -181,7 +181,7 @@ Name | Digital fine generation
 Description | As a traffic officer, I want to issue a digital ticket when a vehicle is expired, in order to enforce municipal regulations
 Acceptance Criteria – Success Stories | -Only allow fines if status is “Overdue” <br> -Generate unique violation number <br> -Record date, time, and location <br> -Send notification to user if registered <br> -Save fine in system history
 Acceptance Criteria – Error Cases | -Attempt to issue a ticket when the status is not “Expired” The vehicle status is Active The status is Unregistered The status is invalid or unrecognized The status changed while the officer was generating the ticket <br> -Error generating unique violation number Failure in numbering service Number collision (duplicate) Database error. <br> -Concurrency issues (two fines at the same time) <br> -Error saving fine to history Database failure Write error History service unavailable Timeout when persisting information
-|Mockups | <img width="637" height="537" alt="7" src="https://github.com/user-attachments/assets/a4ae49c3-6790-49a3-9ba9-1087594900e4" />|
+|Mockups | <img width="627" height="535" alt="4" src="https://github.com/user-attachments/assets/b52b1eec-99bc-4f1c-a136-485488909d9d" /> |
 Autor |@JuanVillota03|
 
 Review
