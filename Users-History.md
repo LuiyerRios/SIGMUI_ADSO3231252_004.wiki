@@ -129,7 +129,7 @@ Description | As a driver, I want to extend the parking time before it expires i
 Acceptance Criteria – Success Stories |-The system must display the “Extend Time” button if the parking session is active <br> -Allow users to add additional time <br> -Recalculate the additional value automatically <br> - Confirm payment before applying the extension <br> -Update the new expiration time correctly
 Acceptance
  Criteria – Error Cases |-The extension button will not be available if the parking has already expired <br> -Zone configuration does not allow extensions <br> -Error calculating the additional value <br> -Failure in rate rules <br> - Error connecting to the rate service.
-|Mockups |  <img width="639" height="540" alt="2" src="https://github.com/user-attachments/assets/f803a826-7c1d-43b0-868a-ffaec0adc63d" />  |
+|Mockups | <img width="609" height="561" alt="1" src="https://github.com/user-attachments/assets/855e21f2-fdbc-4339-b7cf-d25abbfbe862" />  |
 Autor |@JuanVillota03| 
 
 Review
@@ -155,7 +155,7 @@ DETAILED HISTORIES | Verification by transit agent
 Description | As a traffic officer, I want to check a vehicle's license plate to verify if it has an active payment
 Acceptance Criteria – Success Stories |-The traffic officer will entry the license plate number <br> -Display status: Active / Expired / Not registered <br> -Display start and expiration times
 Acceptance Criteria – Error Cases |-Error when entering the license plate manually The license plate contains invalid characters. -Empty field Blank spaces at the beginning or end. <br> -Use of special characters not allowed <br> -Connection error when checking status <br> -Internet connection lost Server timeout <br> -Query service unavailable Backend error 500<br> -Error displaying start and end times Dates are not in a valid format Incorrect time zone End date is earlier than start date Date fields are empty
-|Mockups | <img width="610" height="568" alt="3" src="https://github.com/user-attachments/assets/949890a7-a9b7-46fd-b177-4f111bb68e0c" />  |
+|Mockups | <img width="632" height="532" alt="2" src="https://github.com/user-attachments/assets/79257a5e-ea20-40bb-92c2-39701cc67bb3" />  |
 |Autor|@JuanVillota03|
 
 Review
