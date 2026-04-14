@@ -78,7 +78,7 @@ Revisión
 |Description|As a driver, I want to see the available blue zones on a map so I can decide where to park.|
 |Acceptance criteria|Display map with defined areas, Indicate estimated occupancy (High, Medium, Low), Allow selection of area to view rates, Update availability in real time.|
 |Erros cases|-User: If the user has GPS disabled, the system should display a warning: “To view nearby areas, please enable your location” and center the map on a generic point in the city.<br>-System: If the Maps API fails to load, the system should display a message: “The map could not be loaded. Check your internet connection.”<br>-System: If the real-time availability service fails, the zones should be displayed in gray with the message: “Occupancy information temporarily unavailable.”<br>-System: If the user is in an area without Blue Zone coverage, display a marker or warning: “There are no parking zones enabled at your current location.”|
-|Mockups|<img width="457" height="387" alt="Captura de pantalla 2026-04-10 161901" src="https://github.com/user-attachments/assets/bc96b152-718e-4d10-9954-00482bf5650a" />|
+|Mockups|<img width="537" height="451" alt="Captura de pantalla 2026-04-14 135350" src="https://github.com/user-attachments/assets/f642cb8e-3571-4a4a-a647-829aa0860f3d" />|
 Autor | @Michael717-dot
 
 Review
