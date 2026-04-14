@@ -103,7 +103,7 @@ Name|Start parking time
 Description | As a driver, I want to start the parking time, enter my license plate number, and select the zone to park legally and safely on the street.
 Acceptance Criteria – Success Stories |-The license plate field is mandatory <br> -Mandatory selection of the parking zone <br> -Display the amount to be paid per hour or per day <br> -Allow users to choose how many hours or days they want to park <br>-Calculate the amount automatically <br> -Confirm payment automatically <br> -Generate a payment receipt after completing the above steps users will be able to download their receipt in PDF format
 Acceptance Criteria – Error Cases | -If the license plate field is empty, display a message stating that the license plate is mandatory <br> - If no zone is selected, display “You must select a parking zone” <br> -If the payment fails, display: “Payment error, please try again” <br> - Do not allow the user to continue if there are empty mandatory fields|
-|Mockups| <img width="634" height="488" alt="1" src="https://github.com/user-attachments/assets/bdbe7c3d-9c75-4ca6-a80c-3a10c46fc1df" /> |
+|Mockups| <img width="1366" height="582" alt="1" src="https://github.com/user-attachments/assets/1101b00b-d9da-4255-af24-0455e0f83eb9" /> |
 Autor|@JuanVillota03|
 
 Review
