@@ -209,7 +209,7 @@ Testable ||
 |Description|As a municipal administrator, I want to see occupancy and revenue statistics by area to evaluate the system's performance.|
 |Acceptance criteria|- Allow filtering by date, being able to observe the percentage of occupation of ground, medium and high floor.<br>- Export report in PDF or Excel format.|
 |Error Cases|-No data exists for the selected period.<br>-Incomplete data on arrivals/departures.<br>-Performance issues Query too heavy Slow or frozen system.|
-|Mockups|<img width="743" height="489" alt="Captura de pantalla 2026-04-13 173751" src="https://github.com/user-attachments/assets/d6a132b8-e901-4bbf-a830-7d1420accdc8" />|
+|Mockups|<img width="896" height="753" alt="Captura de pantalla 2026-04-27 155732" src="https://github.com/user-attachments/assets/59aa4b4f-7173-4095-91a6-5465c6518b75" />|
 |Mockup movil|<img width="443" height="765" alt="Captura de pantalla 2026-04-27 154921" src="https://github.com/user-attachments/assets/05f4f761-4659-491c-9728-2e481806af1d" />|
 |Autor |@Michael717-dot|
 
