@@ -132,8 +132,6 @@ Acceptance
 |Mockups | <img width="634" height="464" alt="1" src="https://github.com/user-attachments/assets/2db46276-b7e0-4926-ac1d-bb1b10db82ec" />  |
 Autor |@JuanVillota03| 
 |Mockup movil |
-<img width="391" height="548" alt="1" src="https://github.com/user-attachments/assets/c48f37c5-aa0d-412a-bdb6-3e9233be18ef" />
-<img width="391" height="548" alt="1" src="https://github.com/user-attachments/assets/c48f37c5-aa0d-412a-bdb6-3e9233be18ef" />
 <img width="391" height="548" alt="1" src="https://github.com/user-attachments/assets/c48f37c5-aa0d-412a-bdb6-3e9233be18ef" />|
 Review
 
