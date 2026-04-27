@@ -256,7 +256,8 @@ Review
 | Acceptance criteria | - The system must allow access only to users with administrator role<br>- The system must display the administrative menu after login<br>- The menu must include options to manage parking spaces<br>- The menu must include options to manage users<br>- The menu must allow viewing parking status (occupied/available)<br>- The system must allow updating parking information<br>- The system must reflect changes in real time or after refresh<br>- The administrator must be able to navigate easily between options |
 | Error Cases | - A non-admin user tries to access the administrative menu<br>- The administrative menu fails to load<br>- The system cannot retrieve parking data<br>- Connection or server error occurs<br>- Unauthorized access attempt detected<br>- Changes cannot be saved due to system failure |
 | Mockups |<img width="480" height="428" alt="Captura de pantalla 2026-04-10 162033" src="https://github.com/user-attachments/assets/715afef6-c5a9-4474-aaf3-3c7000c3a4e3" />|
-| Author |@LuiyerRiosB_30|
+| Mockups Movil|<img width="768" height="1383" alt="UH10" src="https://github.com/user-attachments/assets/d557636c-eec5-4ca8-becc-15e39eaa65bb" />|
+| Author |@LuiyerR
 
 ### Review
 
