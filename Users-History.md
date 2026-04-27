@@ -131,7 +131,7 @@ Acceptance
  Criteria – Error Cases |-The extension button will not be available if the parking has already expired <br> -Zone configuration does not allow extensions <br> -Error calculating the additional value <br> -Failure in rate rules <br> - Error connecting to the rate service.
 |Mockups | <img width="634" height="464" alt="1" src="https://github.com/user-attachments/assets/2db46276-b7e0-4926-ac1d-bb1b10db82ec" />  |
 Autor |@JuanVillota03| 
-
+|Mockup movil |<img width="390" height="532" alt="1" src="https://github.com/user-attachments/assets/be0ed1db-9bd8-4092-9b7f-db0289af680b" />|
 Review
 
 
