@@ -29,7 +29,7 @@
 |Error cases|- User: If the email already exists, the system should prevent registration and display: “Thisemail is already linked to an account.”<br> -User: If the license plate does not comply with the regional format (e.g.,AAA123), display: “License plate format not recognized.”<br>- System: If the email delivery service fails, the system should automatically retry or display a message: “Registration successful, but there was a problem sending the confirmation email. Please try again later.”<br>-System: If the database crashes during the process, display: “We were unable to process your registration at this time. Please try again in a few minutes.”|
 | Mockups |  <img width="636" height="539" alt="10" src="https://github.com/user-attachments/assets/25b4a09d-a5d9-4528-bd3b-8f4cb9610b63" > |
 Autor | @Michael717-dot|
-|Mockup movil | <img width="391" height="548" alt="1" src="https://github.com/user-attachments/assets/c48f37c5-aa0d-412a-bdb6-3e9233be18ef" />|
+|Mockup movil | <img width="391" height="548" alt="1" src="" />|
 Review
 
 Review
