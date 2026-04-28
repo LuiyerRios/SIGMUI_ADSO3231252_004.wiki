@@ -12,9 +12,9 @@ The following diagrams represent the structural and behavioral blueprints of the
 ### Sequence Diagram (Registration & Reservation)
 * **Description:** Depicts the step-by-step interaction between the User, the Controller, and the Database for critical workflows.
 * **Purpose:** Validates the flow of the **JWT Authentication** and the business logic for real-time spot allocation.
-## Sequence-Diagram2
+## Sequence-Diagram1
 
-![Sequence2](images/Sequence-Diagram2.png)
+![Sequence1](images/Sequence-Diagram1.png)
 
 ***
 
@@ -30,10 +30,9 @@ The following diagrams represent the structural and behavioral blueprints of the
 ### Use Case Diagram
 * **Description:** Illustrates the interactions between the **System Actors** (Admin, Operator, Citizen) and the platform's core functionalities.
 * **Purpose:** Defines the system's boundary and ensures all **Functional Requirements** are addressed for each user role.
+## Sequence-Diagram2
 
-## Sequence-Diagram1
-![Sequence1](images/Sequence-Diagram1.png)
-
+![Sequence2](images/Sequence-Diagram2.png)
 ***
 
 ### Architecture Diagram (N-Tier)
