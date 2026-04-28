@@ -239,7 +239,7 @@ Review
 |Acceptance criteria|-The system must allow the user to enter their email address<br> -The system must validate if the email is registered <br> -A recovery link or code must be sent to the email<br> -The user must be able to access the link or enter the code<br> -The system must allow the user to create a new password<br> -The new password must meet security requirements<br> -The system must confirm that the password was successfully changed<br>|
 |Error Cases|-The entered email is not registered in the system<br> -The user does not correctly complete the email field<br> -The recovery link has expired<br> -The verification code is incorrect<br> -The new password does not meet the required criteria<br> -Failure in sending the recovery email<br>|
 |Mockups|<img width="477" height="402" alt="imagen" src="https://github.com/user-attachments/assets/6f40f51e-aaf9-425f-bf89-0dc10f6006cd" />|
-|Mockups Movil|<img width="765" height="1277" alt="UH09" src="https://github.com/user-attachments/assets/6fc1611b-edb0-4266-802f-4a65714b158d" />|
+|Mockups Mobile| <img width="245" height="540" alt="Captura de pantalla 2026-04-28 060405" src="https://github.com/user-attachments/assets/2f4d2599-0b3b-49c2-b104-bea37171b1d5" /> |
 Autor |@LuiyerRiosB_30
 
 Review
@@ -263,8 +263,7 @@ Review
 | Acceptance criteria | - The system must allow access only to users with administrator role<br>- The system must display the administrative menu after login<br>- The menu must include options to manage parking spaces<br>- The menu must include options to manage users<br>- The menu must allow viewing parking status (occupied/available)<br>- The system must allow updating parking information<br>- The system must reflect changes in real time or after refresh<br>- The administrator must be able to navigate easily between options |
 | Error Cases | - A non-admin user tries to access the administrative menu<br>- The administrative menu fails to load<br>- The system cannot retrieve parking data<br>- Connection or server error occurs<br>- Unauthorized access attempt detected<br>- Changes cannot be saved due to system failure |
 | Mockups |<img width="480" height="428" alt="Captura de pantalla 2026-04-10 162033" src="https://github.com/user-attachments/assets/715afef6-c5a9-4474-aaf3-3c7000c3a4e3" />|
-| <img width="245" height="540" alt="imagen" src="https://github.com/user-attachments/assets/45f340e8-68e4-4333-a552-eceb10911b1a" />|
-| Author |@LuiyerR
+| Author |@@LuiyerRiosB_30
 
 ### Review
 
