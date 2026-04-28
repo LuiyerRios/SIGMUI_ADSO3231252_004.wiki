@@ -49,7 +49,7 @@ The following diagrams represent the structural and behavioral blueprints of the
 * **Purpose:** It serves as the primary blueprint for the **Implementation Phase**, guiding the construction of the Backend (Node.js/Java) and ensuring that the business logic follows Object-Oriented Programming (OOP) principles.
 
 ## Class-Diagram
-![Class Diagram](images/Class-Diagram.jpeg)
+<img width="1181" height="831" alt="Class Diagram" src="https://github.com/user-attachments/assets/6fef9318-463d-4ba2-908a-0f4c3a0b4665" />
 
 ***
 
