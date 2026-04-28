@@ -187,8 +187,8 @@ Name | Digital fine generation
 Description | As a traffic officer, I want to issue a digital ticket when a vehicle is expired, in order to enforce municipal regulations
 Acceptance Criteria – Success Stories | -Only allow fines if status is “Expired” <br> -Generate unique violation number <br> -Record date, time, and location <br> -Save fine in system history
 Acceptance Criteria – Error Cases | -Attempt to issue a ticket when the status is not “Expired” The vehicle status is Active The status is Unregistered The status is invalid or unrecognized The status changed while the officer was generating the ticket <br> -Error generating unique violation number Failure in numbering service Number collision (duplicate) Database error. <br> -Concurrency issues (two fines at the same time) <br> -Error saving fine to history Database failure Write error History service unavailable Timeout when persisting information
-|Mockups |<img width="813" height="685" alt="Captura de pantalla 2026-04-16 163646" src="https://github.com/user-attachments/assets/ac468a3b-d828-4811-85f1-e06cd296334b" />|
-|Mockup movil |<img width="392" height="822" alt="Captura de pantalla 2026-04-27 073657" src="https://github.com/user-attachments/assets/5c6b3832-95c9-489a-8faa-513f2864ed47" />|
+|Mockups | <img width="448" height="374" alt="imagen" src="https://github.com/user-attachments/assets/83eff0a5-d13d-44b4-b988-8d6deed22121" /> |
+|Mockup mobile | <img width="244" height="542" alt="Captura de pantalla 2026-04-28 055720" src="https://github.com/user-attachments/assets/4c6ecf36-b851-484f-be05-dd5e5a835b8f" /> |
 |Autor |@JuanVillota03|
 
 Review
@@ -238,7 +238,7 @@ Review
 |Description|If a user forgets their password, they can access the password recovery option. The system will ask for their registered email address and send a verification link or code. The user will then need to verify their identity and can set a new password to regain access to the platform|
 |Acceptance criteria|-The system must allow the user to enter their email address<br> -The system must validate if the email is registered <br> -A recovery link or code must be sent to the email<br> -The user must be able to access the link or enter the code<br> -The system must allow the user to create a new password<br> -The new password must meet security requirements<br> -The system must confirm that the password was successfully changed<br>|
 |Error Cases|-The entered email is not registered in the system<br> -The user does not correctly complete the email field<br> -The recovery link has expired<br> -The verification code is incorrect<br> -The new password does not meet the required criteria<br> -Failure in sending the recovery email<br>|
-|Mockups|<img width="410" height="346" alt="mockup-forgotpasword" src="https://github.com/user-attachments/assets/ffb6ab1e-ff83-4fc5-afaa-0fcf596bc767" />|
+|Mockups|<img width="477" height="402" alt="imagen" src="https://github.com/user-attachments/assets/6f40f51e-aaf9-425f-bf89-0dc10f6006cd" />|
 |Mockups Movil|<img width="765" height="1277" alt="UH09" src="https://github.com/user-attachments/assets/6fc1611b-edb0-4266-802f-4a65714b158d" />|
 Autor |@LuiyerRiosB_30
 
@@ -263,7 +263,7 @@ Review
 | Acceptance criteria | - The system must allow access only to users with administrator role<br>- The system must display the administrative menu after login<br>- The menu must include options to manage parking spaces<br>- The menu must include options to manage users<br>- The menu must allow viewing parking status (occupied/available)<br>- The system must allow updating parking information<br>- The system must reflect changes in real time or after refresh<br>- The administrator must be able to navigate easily between options |
 | Error Cases | - A non-admin user tries to access the administrative menu<br>- The administrative menu fails to load<br>- The system cannot retrieve parking data<br>- Connection or server error occurs<br>- Unauthorized access attempt detected<br>- Changes cannot be saved due to system failure |
 | Mockups |<img width="480" height="428" alt="Captura de pantalla 2026-04-10 162033" src="https://github.com/user-attachments/assets/715afef6-c5a9-4474-aaf3-3c7000c3a4e3" />|
-| Mockups Movil|<img width="768" height="1383" alt="UH10" src="https://github.com/user-attachments/assets/d557636c-eec5-4ca8-becc-15e39eaa65bb" />|
+| <img width="245" height="540" alt="imagen" src="https://github.com/user-attachments/assets/45f340e8-68e4-4333-a552-eceb10911b1a" />|
 | Author |@LuiyerR
 
 ### Review
