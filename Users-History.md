@@ -262,8 +262,9 @@ Review
 | Description | As an administrator, I want to access an administrative parking menu so that I can manage parking spaces, users, and system settings efficiently within the platform. |
 | Acceptance criteria | - The system must allow access only to users with administrator role<br>- The system must display the administrative menu after login<br>- The menu must include options to manage parking spaces<br>- The menu must include options to manage users<br>- The menu must allow viewing parking status (occupied/available)<br>- The system must allow updating parking information<br>- The system must reflect changes in real time or after refresh<br>- The administrator must be able to navigate easily between options |
 | Error Cases | - A non-admin user tries to access the administrative menu<br>- The administrative menu fails to load<br>- The system cannot retrieve parking data<br>- Connection or server error occurs<br>- Unauthorized access attempt detected<br>- Changes cannot be saved due to system failure |
-| Mockups |<img width="480" height="428" alt="Captura de pantalla 2026-04-10 162033" src="https://github.com/user-attachments/assets/715afef6-c5a9-4474-aaf3-3c7000c3a4e3" />|
-| Author |@@LuiyerRiosB_30
+| Mockups | <img width="443" height="374" alt="imagen" src="https://github.com/user-attachments/assets/d53b0dfa-2746-4b93-904c-4f9572bb6809" /> |
+|Mockups mobile| <img width="245" height="539" alt="imagen" src="https://github.com/user-attachments/assets/43782489-6037-4ca3-bb48-3d033f0329ac" /> |
+| Author |@LuiyerRiosB_30
 
 ### Review
 
@@ -285,8 +286,8 @@ Review
 | Description | The user selects and clicks the “Help” option, which redirects them to a page where they can submit a report about any issues they're experiencing; they will then receive a response via the in-app inbox. |
 | Acceptance criteria | - The system must display a visible “Help” option/button within the application's navigation or menu.<br>-When the user clicks the “Help” option, the system must redirect them to the Help/Support page.<br>- The Help page must include a form or input area where the user can describe and submit their issue/report.<br>- The Help page must include a form or input area where the user can describe and submit their issue/report.<br>- Once submitted, the system must display a confirmation message indicating that the report was sent successfully.<br>- The submitted report must be stored/processed so support staff can review it. <br>- The user must receive the support response through the in-app inbox/message center.<br>-The user must receive the support response through the in-app inbox/message center. |
 | Error Cases | - If the user loses connection while submitting a help request, the system must inform the user that the request could not be sent due to connectivity issues.<br>-If the user attempts to access the inbox but support responses cannot be retrieved, the system must notify the user that messages are currently unavailable.<br>- If the Help page cannot be loaded after clicking the Help option, the system must display an error message indicating that the page is temporarily unavailable.<br>- If the report cannot be submitted due to a system/server error, the system must notify the user that the submission failed and prompt them to try again later<br>- If the user enters invalid data in any required field (e.g., unsupported characters or exceeding text limits), the system must display a validation error and prevent submission.<br>- If the user attempts to submit the help form without completing the required fields, the system must display an error message indicating that all mandatory fields must be filled. |
-| Mockups |<img width="443" height="374" alt="imagen" src="https://github.com/user-attachments/assets/d53b0dfa-2746-4b93-904c-4f9572bb6809" />|
-|Mockups mobile| <img width="245" height="539" alt="imagen" src="https://github.com/user-attachments/assets/43782489-6037-4ca3-bb48-3d033f0329ac" /> |
+| Mockups ||
+|Mockups mobile|  |
 | Author |@LuiyerRiosB_30|
 
 ### Review
