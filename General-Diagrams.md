@@ -18,21 +18,21 @@ The following diagrams represent the structural and behavioral blueprints of the
 
 ***
 
-### Entity-Relationship Diagram (ERD/MER)
-* **Description:** Represents the logical data structure, including core entities like **User, Vehicle, Zone, Reservation,** and **Payment**.
-* **Purpose:** Defines the relationships and constraints (PK/FK) required to maintain data integrity and support complex queries.
-
-## MER
-![MER](images/MER.png)
-
-***
-
 ### Use Case Diagram
 * **Description:** Illustrates the interactions between the **System Actors** (Admin, Operator, Citizen) and the platform's core functionalities.
 * **Purpose:** Defines the system's boundary and ensures all **Functional Requirements** are addressed for each user role.
 ## Sequence-Diagram2
 
 ![Sequence2](images/Sequence-Diagram2.png)
+***
+
+### Entity-Relationship Diagram (ERD/MER)
+* **Description:** Represents the logical data structure, including core entities like **User, Vehicle, Zone, Reservation,** and **Payment**.
+* **Purpose:** Defines the relationships and constraints (PK/FK) required to maintain data integrity and support complex queries.
+
+## MER
+<img width="1371" height="901" alt="MER" src="https://github.com/user-attachments/assets/d5ab3178-2b71-4a1b-97f7-dbf3863f50d8" />
+
 ***
 
 ### Architecture Diagram (N-Tier)
