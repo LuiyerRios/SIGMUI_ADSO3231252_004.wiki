@@ -54,7 +54,7 @@ Review
 |Description|As a driver, I want to log in with my email and password to access my active parking spots.|
 |Acceptance criteria|The system must validate credentials,If they are incorrect, display an error message,Allow password recovery,Keep sessions active during continuous use.
 |Error Cases|- User: If the user enters an incorrect password 5 times in a row, the system must lock the account for 15 minutes for security reasons.<br>- User: If the email address entered does not exist in the system when attempting to recover a password, display: “There is no account associated with this email address.”<br>- System: If the authentication service does not respond, display: “Error connecting to the security server. Please try again later.”<br>-System: If the session expires due to inactivity but the user attempts to perform an action, the system should redirect them to the login page with the message: “Your sess
-|Mockups| <img width="587" height="471" alt="Captura de pantalla 2026-04-27 082536" src="https://github.com/user-attachments/assets/8ae01efa-6823-4d6c-a08e-ea95c52b44b7" /> | 
+|Mockups| <img width="611" height="484" alt="Captura de pantalla 2026-04-28 051826" src="https://github.com/user-attachments/assets/d47b4d56-b529-4534-99e0-d5955440bfd9" /> | 
 Autor | @Michael717-dot|
 
 
@@ -80,7 +80,7 @@ Revisión
 |Description|As a driver, I want to see the available blue zones on a map so I can decide where to park.|
 |Acceptance criteria|Display map with defined areas, Indicate estimated occupancy (High, Medium, Low), Allow selection of area to view rates, Update availability in real time.|
 |Erros cases|-User: If the user has GPS disabled, the system should display a warning: “To view nearby areas, please enable your location” and center the map on a generic point in the city.<br>-System: If the Maps API fails to load, the system should display a message: “The map could not be loaded. Check your internet connection.”<br>-System: If the real-time availability service fails, the zones should be displayed in gray with the message: “Occupancy information temporarily unavailable.”<br>-System: If the user is in an area without Blue Zone coverage, display a marker or warning: “There are no parking zones enabled at your current location.”|
-|Mockups|<img width="537" height="451" alt="Captura de pantalla 2026-04-14 135350" src="https://github.com/user-attachments/assets/f642cb8e-3571-4a4a-a647-829aa0860f3d" />|
+|Mockups| <img width="591" height="502" alt="Captura de pantalla 2026-04-28 051920" src="https://github.com/user-attachments/assets/5b8ac2b6-a8a3-4607-89e8-659c2f022ba0" /> |
 Autor | @Michael717-dot
 
 Review
