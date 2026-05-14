@@ -3,17 +3,18 @@
 
 | HISTORY | DESCRIPTION | RESPONSIBLE |
 |--------|------------|-------------|
-| [HU-001](#hu-001---user-sign-up) | User sign up | @Michael717-dot |
-| [HU-002](#hu-002---user-sign-in) | User sign in | @Michael717-dot |
-| [HU-003](#hu-003---display-of-available-areas) | Display of available areas | @Michael717-dot |
-| [HU-004](#hu-004---start-parking-time) | Start parking time | @JuanVillota03 |
-| [HU-005](#hu-005---parking-time-extension) | Parking time extension | @JuanVillota03 |
-| [HU-006](#hu-006---verification-by-transit-agent) | Verification by transit agent | @JuanVillota03 |
-| [HU-007](#hu-007---digital-fine-generation) | Digital fine generation | @JuanVillota03 |
+| [HU-001](#hu-001---user-sign-up) | User sign up | @Sebas923 |
+| [HU-002](#hu-002---user-sign-in) | User sign in | @LuiyerRiosB_30 |
+| [HU-003](#hu-003---display-of-available-areas) | Display of available areas | @LuiyerRiosB_30 |
+| [HU-004](#hu-004---start-parking-time) | Start parking time | @jhoansebastiantapasco9-blip |
+| [HU-005](#hu-005---parking-time-extension) | Parking time extension | @jhoansebastiantapasco9-blip |
+| [HU-006](#hu-006---verification-by-transit-agent) | Verification by transit agent | @Sebas923  |
+| [HU-007](#hu-007---digital-fine-generation) | Digital fine generation | @Michael717-dot |
 | [HU-008](#hu-008---municipal-administrative-dashboard) | Municipal administrative dashboard | @Michael717-dot |
-| [HU-009](#hu-009---Forgot-your-password) | Forgot your password |@LuiyerRiosB_30|
-| [HU-010](#hu-010---Administrative-Parking-Menu) | Administrative Parking Menu |@LuiyerRiosB_30|
+| [HU-009](#hu-009---Forgot-your-password) | Forgot your password |@JuanVillota03|
+| [HU-010](#hu-010---Administrative-Parking-Menu) | Administrative Parking Menu |@JuanVillota03|
 | [HU-011](#hu-011---Help-option-menu) | Help Option Menu |@LuiyerRiosB_30|
+| [HU-012](#hu-011---Verify-Email) | Verify Email |@LuiyerRiosB_30|
 ---
 
 
@@ -29,10 +30,9 @@
 |Error cases|- User: If the email already exists, the system should prevent registration and display: “Thisemail is already linked to an account.”<br> -User: If the license plate does not comply with the regional format (e.g.,AAA123), display: “License plate format not recognized.”<br>- System: If the email delivery service fails, the system should automatically retry or display a message: “Registration successful, but there was a problem sending the confirmation email. Please try again later.”<br>-System: If the database crashes during the process, display: “We were unable to process your registration at this time. Please try again in a few minutes.”|
 | Mockups | <img width="398" height="348" alt="Captura de pantalla 2026-04-28 051617" src="https://github.com/user-attachments/assets/1d5ac37b-eb90-43eb-bda2-b35ea7e260c5" /> |
 |Mockups mobile | <img width="279" height="612" alt="imagen" src="https://github.com/user-attachments/assets/b627440e-17cd-4c14-a482-fb82af23c10e" />|
-Autor | @Michael717-dot|
-Review
+|Autor | @sebas923|
 
-Review
+### Review
 
 |Criterion|Comment|
 |------|------------|
@@ -56,11 +56,9 @@ Review
 |Error Cases|- User: If the user enters an incorrect password 5 times in a row, the system must lock the account for 15 minutes for security reasons.<br>- User: If the email address entered does not exist in the system when attempting to recover a password, display: “There is no account associated with this email address.”<br>- System: If the authentication service does not respond, display: “Error connecting to the security server. Please try again later.”<br>-System: If the session expires due to inactivity but the user attempts to perform an action, the system should redirect them to the login page with the message: “Your sess
 |Mockups| <img width="611" height="484" alt="Captura de pantalla 2026-04-28 051826" src="https://github.com/user-attachments/assets/d47b4d56-b529-4534-99e0-d5955440bfd9" /> | 
 |Mockups mobile| <img width="276" height="603" alt="imagen" src="https://github.com/user-attachments/assets/612c4b64-e8d0-4f8d-9d8e-a49d9955330b" /> |
-Autor | @Michael717-dot|
+|Autor | @LuiyerRiosB_30|
 
-
-
-Revisión
+### Review
 
 |Criterio|Comentario|
 |----|------------|
@@ -83,10 +81,9 @@ Revisión
 |Erros cases|-User: If the user has GPS disabled, the system should display a warning: “To view nearby areas, please enable your location” and center the map on a generic point in the city.<br>-System: If the Maps API fails to load, the system should display a message: “The map could not be loaded. Check your internet connection.”<br>-System: If the real-time availability service fails, the zones should be displayed in gray with the message: “Occupancy information temporarily unavailable.”<br>-System: If the user is in an area without Blue Zone coverage, display a marker or warning: “There are no parking zones enabled at your current location.”|
 |Mockups| <img width="591" height="502" alt="Captura de pantalla 2026-04-28 051920" src="https://github.com/user-attachments/assets/5b8ac2b6-a8a3-4607-89e8-659c2f022ba0" /> |
 |Mockups mobile| <img width="270" height="605" alt="imagen" src="https://github.com/user-attachments/assets/937bdd61-ce30-4d43-bd71-5d8ae6fa9561" />|
-Autor | @Michael717-dot
+|Autor |@LuiyerRiosB_30|
 
-Review
-
+### Review
 
 |Criterion|Comment|
 |----|------------|
@@ -109,10 +106,9 @@ Acceptance Criteria – Success Stories |-The license plate field is mandatory <
 Acceptance Criteria – Error Cases | -If the license plate field is empty, display a message stating that the license plate is mandatory <br> - If no zone is selected, display “You must select a parking zone” <br> -If the payment fails, display: “Payment error, please try again” <br> - Do not allow the user to continue if there are empty mandatory fields|
 |Mockups| <img width="548" height="457" alt="Captura de pantalla 2026-04-28 054657" src="https://github.com/user-attachments/assets/46cab8c3-ec4a-45ff-9034-dd6e528d1c54" />|
 |Mockups mobile| <img width="228" height="508" alt="imagen" src="https://github.com/user-attachments/assets/96c43e69-7997-46a9-aa4f-53ab94411591" /> |
-Autor|@JuanVillota03|
+|Autor|@Jhoansebastiantapasco-9-blip|
 
-Review
-
+### Review
 
 |Criterion|Comment|
 |------|------------|
@@ -135,10 +131,10 @@ Acceptance Criteria – Success Stories |-The system must display the “Extend 
 Acceptance
  Criteria – Error Cases |-The extension button will not be available if the parking has already expired <br> -Zone configuration does not allow extensions <br> -Error calculating the additional value <br> -Failure in rate rules <br> - Error connecting to the rate service.
 |Mockups | <img width="544" height="459" alt="Captura de pantalla 2026-04-28 054741" src="https://github.com/user-attachments/assets/632b7a4d-0b5e-4eca-ad57-bbed269144c4" /> |
-Autor |@JuanVillota03| 
-|Mockup movil | <img width="223" height="497" alt="Captura de pantalla 2026-04-28 054813" src="https://github.com/user-attachments/assets/039b98c0-6e81-405e-8a57-497ba3cec36a" />|
-Review
+|Mockup mobile | <img width="223" height="497" alt="Captura de pantalla 2026-04-28 054813" src="https://github.com/user-attachments/assets/039b98c0-6e81-405e-8a57-497ba3cec36a" />|
+|Autor |@Jhoansebastiantapasco-9-blip| 
 
+### Review
 
 |Criterion|Comment|
 |------|------------|
@@ -162,9 +158,9 @@ Acceptance Criteria – Success Stories |-The traffic officer will entry the lic
 Acceptance Criteria – Error Cases |-Error when entering the license plate manually The license plate contains invalid characters. -Empty field Blank spaces at the beginning or end. <br> -Use of special characters not allowed <br> -Connection error when checking status <br> -Internet connection lost Server timeout <br> -Query service unavailable Backend error 500<br> -Error displaying start and end times Dates are not in a valid format Incorrect time zone End date is earlier than start date Date fields are empty
 |Mockups | <img width="446" height="410" alt="Captura de pantalla 2026-04-28 042142" src="https://github.com/user-attachments/assets/56d662ef-0d3a-4007-b325-3fda017ca041" /> |
 |Mockups mobile| <img width="280" height="620" alt="imagen" src="https://github.com/user-attachments/assets/7dc5dfa9-4466-41d8-97b9-014bf75fcaa1" />|
-|Autor|@JuanVillota03|
+|Autor|@sebas923|
 
-Review
+### Review
 
 |Criterion|Comment|
 |------|------------|
@@ -189,9 +185,9 @@ Acceptance Criteria – Success Stories | -Only allow fines if status is “Expi
 Acceptance Criteria – Error Cases | -Attempt to issue a ticket when the status is not “Expired” The vehicle status is Active The status is Unregistered The status is invalid or unrecognized The status changed while the officer was generating the ticket <br> -Error generating unique violation number Failure in numbering service Number collision (duplicate) Database error. <br> -Concurrency issues (two fines at the same time) <br> -Error saving fine to history Database failure Write error History service unavailable Timeout when persisting information
 |Mockups | <img width="448" height="374" alt="imagen" src="https://github.com/user-attachments/assets/83eff0a5-d13d-44b4-b988-8d6deed22121" /> |
 |Mockup mobile | <img width="244" height="542" alt="Captura de pantalla 2026-04-28 055720" src="https://github.com/user-attachments/assets/4c6ecf36-b851-484f-be05-dd5e5a835b8f" /> |
-|Autor |@JuanVillota03|
+|Autor |@Michael717-dot|
 
-Review
+### Review
 
 |Criterion|Comment|
 |------|------------|
@@ -214,10 +210,10 @@ Testable ||
 |Acceptance criteria|- Allow filtering by date, being able to observe the percentage of occupation of ground, medium and high floor.<br>- Export report in PDF or Excel format.|
 |Error Cases|-No data exists for the selected period.<br>-Incomplete data on arrivals/departures.<br>-Performance issues Query too heavy Slow or frozen system.|
 |Mockups|<img width="866" height="476" alt="Captura de pantalla 2026-04-27 160020" src="https://github.com/user-attachments/assets/76ff9bd9-5187-4a0c-95f6-33fa9dada7a7" />|
-|Mockup movil|<img width="443" height="765" alt="Captura de pantalla 2026-04-27 154921" src="https://github.com/user-attachments/assets/05f4f761-4659-491c-9728-2e481806af1d" />|
+|Mockup mobile|<img width="443" height="765" alt="Captura de pantalla 2026-04-27 154921" src="https://github.com/user-attachments/assets/05f4f761-4659-491c-9728-2e481806af1d" />|
 |Autor |@Michael717-dot|
 
-Review
+### Review
 
 |Criterion|Comment|
 |----|------------|
@@ -240,9 +236,9 @@ Review
 |Error Cases|-The entered email is not registered in the system<br> -The user does not correctly complete the email field<br> -The recovery link has expired<br> -The verification code is incorrect<br> -The new password does not meet the required criteria<br> -Failure in sending the recovery email<br>|
 |Mockups|<img width="477" height="402" alt="imagen" src="https://github.com/user-attachments/assets/6f40f51e-aaf9-425f-bf89-0dc10f6006cd" />|
 |Mockups Mobile| <img width="245" height="540" alt="Captura de pantalla 2026-04-28 060405" src="https://github.com/user-attachments/assets/2f4d2599-0b3b-49c2-b104-bea37171b1d5" /> |
-Autor |@LuiyerRiosB_30
+|Autor |@JuanVillota03|
 
-Review
+### Review
 
 |Criterion|Comment|
 |----|------------|
@@ -264,7 +260,7 @@ Review
 | Error Cases | - A non-admin user tries to access the administrative menu<br>- The administrative menu fails to load<br>- The system cannot retrieve parking data<br>- Connection or server error occurs<br>- Unauthorized access attempt detected<br>- Changes cannot be saved due to system failure |
 | Mockups | <img width="443" height="374" alt="imagen" src="https://github.com/user-attachments/assets/d53b0dfa-2746-4b93-904c-4f9572bb6809" /> |
 |Mockups mobile| <img width="245" height="539" alt="imagen" src="https://github.com/user-attachments/assets/43782489-6037-4ca3-bb48-3d033f0329ac" /> |
-| Author |@LuiyerRiosB_30
+| Author |@JuanVillota03|
 
 ### Review
 
@@ -301,6 +297,7 @@ Review
 | Estimated |
 | Small |
 | Testable |
+
 ## HU-012 - Verify Email
 
 | Field | Description |
