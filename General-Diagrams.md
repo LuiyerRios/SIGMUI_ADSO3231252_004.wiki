@@ -32,7 +32,7 @@ The following diagrams represent the structural and behavioral blueprints of the
 * **Purpose:** Defines the relationships and constraints (PK/FK) required to maintain data integrity and support complex queries.
 
 ## MER
-<img width="1371" height="901" alt="MER" src="https://github.com/user-attachments/assets/d5ab3178-2b71-4a1b-97f7-dbf3863f50d8" />
+<img width="1371" height="901" alt="MER-Página-1 drawio" src="https://github.com/user-attachments/assets/84892f23-59d9-4a8f-b604-045d330e9f16" />
 
 ***
 
