@@ -14,7 +14,7 @@ The following diagrams represent the structural and behavioral blueprints of the
 * **Purpose:** Validates the flow of the **JWT Authentication** and the business logic for real-time spot allocation.
 ## Sequence-Diagram1
 
-<img width="751" height="401" alt="Sequence Diagram drawio" src="https://github.com/user-attachments/assets/3dd5568f-a152-410c-a9bd-75649b870b35" />
+<img width="751" height="401" alt="Sequence Diagram drawio" src="https://github.com/user-attachments/assets/cbb44a08-d7bc-4c83-b945-6b4e06042544" />
 
 
 ***
