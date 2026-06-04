@@ -184,7 +184,7 @@ Description | As a traffic officer, I want to issue a digital ticket when a vehi
 Acceptance Criteria – Success Stories | -Only allow fines if status is “Expired” <br> -Generate unique violation number <br> -Record date, time, and location <br> -Save fine in system history
 Acceptance Criteria – Error Cases | -Attempt to issue a ticket when the status is not “Expired” The vehicle status is Active The status is Unregistered The status is invalid or unrecognized The status changed while the officer was generating the ticket <br> -Error generating unique violation number Failure in numbering service Number collision (duplicate) Database error. <br> -Concurrency issues (two fines at the same time) <br> -Error saving fine to history Database failure Write error History service unavailable Timeout when persisting information
 |Mockups |<img width="638" height="535" alt="Captura de pantalla 2026-06-04 111424" src="https://github.com/user-attachments/assets/58955bc1-a56c-4922-b056-8688db45e777" />|
-|Mockup mobile ||
+|Mockup mobile |<img width="396" height="860" alt="Captura de pantalla 2026-06-04 110522" src="https://github.com/user-attachments/assets/bd9c3b5c-91ce-444c-9e2a-2b921926ee07" />|
 |Autor |@Michael717-dot|
 
 ### Review
