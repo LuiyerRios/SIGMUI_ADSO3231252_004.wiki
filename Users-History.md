@@ -234,7 +234,7 @@ Testable ||
 |Description|If a user forgets their password, they can access the password recovery option. The system will ask for their registered email address and send a verification link or code. The user will then need to verify their identity and can set a new password to regain access to the platform|
 |Acceptance criteria|-The system must allow the user to enter their email address<br> -The system must validate if the email is registered <br> -A recovery link or code must be sent to the email<br> -The user must be able to access the link or enter the code<br> -The system must allow the user to create a new password<br> -The new password must meet security requirements<br> -The system must confirm that the password was successfully changed<br>|
 |Error Cases|-The entered email is not registered in the system<br> -The user does not correctly complete the email field<br> -The recovery link has expired<br> -The verification code is incorrect<br> -The new password does not meet the required criteria<br> -Failure in sending the recovery email<br>|
-|Mockups|<img width="477" height="402" alt="imagen" src="https://github.com/user-attachments/assets/6f40f51e-aaf9-425f-bf89-0dc10f6006cd" />|
+|Mockups|<img width="1372" height="1146" alt="Mockp-009" src="https://github.com/user-attachments/assets/729427f2-e21c-4f82-9812-0c7363eb1f38" />|
 |Mockups Mobile| <img width="245" height="540" alt="Captura de pantalla 2026-04-28 060405" src="https://github.com/user-attachments/assets/2f4d2599-0b3b-49c2-b104-bea37171b1d5" /> |
 |Autor |@JuanVillota03|
 
