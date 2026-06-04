@@ -298,27 +298,3 @@ Testable ||
 | Small |
 | Testable |
 
-## HU-012 - Verify Email
-
-| Field | Description |
-|------|-------------|
-| **Name** | Verify Email |
-| **User Story ID** | HU-012 |
-| **Description** | As an Administrator, I want users to validate their accounts via email so that I can corroborate that they are real accounts, reduce fraud or fake registrations, and obtain more accurate metrics on service usage and performance. |
-| **Acceptance Criteria** | - The system automatically generates and sends a unique token to the email address after registration (HU-001).<br>- The system blocks full access to parking services until the user enters the 6-digit verification code.<br>- Upon entering the correct code, the system updates the account status to "Active/Verified".<br>- The token has a 10-minute expiration time for security purposes. |
-| **Error Cases** | - Invalid Code: “Invalid verification code. Please try again.”<br>- Expired Code: “The code has expired. Please request a new one.”<br>- Sending Failure: “There was a problem sending the code. Please try again later.”<br>- Database Failure: “We were unable to process the verification. Please try again in a few minutes.” |
-| **Mockups** | Pending |
-| **Mobile Mockups** | Pending |
-| **Author** | @LuiyerRiosB_30 |
-
-### Review
-
-| Criterion | Comment |
-|----------|---------|
-| Complete |
-| Consistent | 
-| Negotiable | 
-| Valuable |
-| Estimated |
-| Small |
-| Testable |
