@@ -27,7 +27,7 @@ Integration with external services (maps and payments)
 The system is structured under a 3-layer architecture:
 
 Presentation Layer (Frontend)
-Web/Mobile application developed in React or Angular.
+Web/Mobile application developed in React.
 
 Business Logic Layer (Backend)
 REST API with controllers, services, JWT middleware, and business rules.
